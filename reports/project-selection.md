@@ -1,6 +1,6 @@
 # Autonomous Project Selection Report
 
-**Generated:** `2026-12-14T15:20:14Z`
+**Generated:** `2026-12-14T15:41:59Z`
 
 > **Scope & Disclaimer:** Heuristic scores measure observable repository structure, modularity, testing, CI/CD, documentation, security hygiene, community signals, and maintenance activity. They are not a complete assessment of runtime correctness or true engineering quality.
 
@@ -13,13 +13,13 @@
 | 3 | [Cognee-powered-dev-context](https://github.com/CyberCodezilla/Cognee-powered-dev-context) | **72.62** | 19.8 | 15.8 | 12.8 | 7.5 | 6.0 | 6.0 | 1.5 | 3.2 | 1.00x |
 | 4 | [ENV-entors](https://github.com/CyberCodezilla/ENV-entors) | **69.66** | 19.7 | 15.8 | 14.0 | 4.5 | 6.0 | 5.0 | 0.3 | 4.3 | 1.00x |
 | 5 | [privacyshield](https://github.com/CyberCodezilla/privacyshield) | **67.97** | 20.0 | 18.0 | 7.9 | 2.0 | 6.0 | 6.0 | 1.5 | 6.5 | 1.00x |
-| 6 | [Manthan](https://github.com/CyberCodezilla/Manthan) | **66.99** | 20.0 | 16.6 | 8.2 | 5.0 | 10.5 | 5.0 | 0.0 | 1.7 | 1.00x |
+| 6 | [PRO_CAD-python](https://github.com/CyberCodezilla/PRO_CAD-python) | **61.15** | 14.3 | 15.0 | 14.0 | 2.5 | 6.0 | 1.0 | 3.6 | 4.8 | 1.00x |
 
 ## Other Qualifying Repositories
 
 | Repository | Score | Source Files | Tests | CI Files | Notes |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [PRO_CAD-python](https://github.com/CyberCodezilla/PRO_CAD-python) | 61.15 | 43 | 15 | 1 | qualified |
+| [Manthan](https://github.com/CyberCodezilla/Manthan) | 66.99 | 166 | 2 | 0 | excluded_from_featured_by_config |
 | [vcet.edu.in](https://github.com/CyberCodezilla/vcet.edu.in) | 57.53 | 519 | 0 | 0 | qualified |
 | [Zero-Touch](https://github.com/CyberCodezilla/Zero-Touch) | 57.18 | 58 | 26 | 0 | qualified |
 | [Mitra-Skill](https://github.com/CyberCodezilla/Mitra-Skill) | 54.16 | 115 | 2 | 0 | qualified |

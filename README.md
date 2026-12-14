@@ -22,7 +22,7 @@ I'm an engineering student in Mumbai who enjoys building full-stack systems, dev
 <a href="https://github.com/CyberCodezilla/Cognee-powered-dev-context"><img src="./assets/project-3.svg" width="100%" alt="Cognee-powered-dev-context — A full-stack developer context engine that captures your coding sessions, builds semantic…" /></a>
 <a href="https://github.com/CyberCodezilla/ENV-entors"><img src="./assets/project-4.svg" width="100%" alt="ENV-entors — Every route tells a story. Read it before you leave." /></a>
 <a href="https://github.com/CyberCodezilla/privacyshield"><img src="./assets/project-5.svg" width="100%" alt="privacyshield — Empowering Enterprise AI Adoption with Zero Data Leakage. PrivacyShield is a high-performance…" /></a>
-<a href="https://github.com/CyberCodezilla/Manthan"><img src="./assets/project-6.svg" width="100%" alt="Manthan — The operations layer for revenue disputes. Settles chargebacks, refund requests, and failed…" /></a>
+<a href="https://github.com/CyberCodezilla/PRO_CAD-python"><img src="./assets/project-6.svg" width="100%" alt="PRO_CAD-python — Industrial-grade 2D drafting, parametric constraint solving, and intelligent 3D orthographic…" /></a>
 
 <sub>Autonomously ranked from public repositories (6 selected). See the <a href="./reports/project-selection.md">transparent scoring methodology &amp; report</a>.</sub>
 <!-- AUTONOMOUS-PROJECTS:END -->

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:20:14Z",
+  "generated_at": "2026-12-14T15:41:59Z",
   "disclaimer": "Heuristic scores measure observable repository structure, modularity, testing, CI/CD, documentation, security hygiene, community signals, and maintenance activity. They are not a complete assessment of runtime correctness or true engineering quality.",
   "selected": [
     {
@@ -55,7 +55,8 @@
       "final_score": 86.69,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "Rescue-Link",
@@ -111,7 +112,8 @@
       "final_score": 78.22,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "Cognee-powered-dev-context",
@@ -171,7 +173,8 @@
       "final_score": 72.62,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "ENV-entors",
@@ -228,7 +231,8 @@
       "final_score": 69.66,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "privacyshield",
@@ -283,60 +287,58 @@
       "final_score": 67.97,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
-      "name": "Manthan",
-      "html_url": "https://github.com/CyberCodezilla/Manthan",
-      "homepage": "https://manthan.quest",
+      "name": "PRO_CAD-python",
+      "html_url": "https://github.com/CyberCodezilla/PRO_CAD-python",
+      "homepage": null,
       "primary_language": "Python",
-      "domain_label": "FULL-STACK WEB PLATFORM",
-      "summary": "The operations layer for revenue disputes. Settles chargebacks, refund requests, and failed\u2026",
+      "domain_label": "CAD & 3D ENGINEERING",
+      "summary": "Industrial-grade 2D drafting, parametric constraint solving, and intelligent 3D orthographic\u2026",
       "top_stack": [
-        "JavaScript",
         "Python",
-        "TypeScript",
-        "FastAPI"
+        "build123d",
+        "ezdxf",
+        "OpenGL"
       ],
       "highlights": [
-        "2 test files",
-        "Docker",
-        "Updated Jun 2026"
+        "15 test files",
+        "CI/CD",
+        "1 star",
+        "Updated Aug 2026"
       ],
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-06-05T04:42:23Z",
-      "effective_source_files": 166,
-      "effective_source_bytes": 2299834,
-      "test_files_count": 2,
-      "workflow_files_count": 0,
+      "pushed_at": "2026-08-30T17:30:16Z",
+      "effective_source_files": 43,
+      "effective_source_bytes": 510173,
+      "test_files_count": 15,
+      "workflow_files_count": 1,
       "architecture_dirs": [
-        "agent",
-        "api",
-        "app",
-        "components",
-        "lib",
-        "services",
+        "engine",
         "src",
-        "workers"
+        "utils"
       ],
       "breakdown": {
-        "architecture_modularity": 20.0,
-        "implementation_depth": 16.6,
-        "testing_infrastructure": 8.17,
-        "cicd_deployment": 5.0,
-        "documentation_quality": 10.5,
-        "security_quality": 5.0,
-        "community_ecosystem": 0.0,
-        "recency_maintenance": 1.72
+        "architecture_modularity": 14.3,
+        "implementation_depth": 15.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 2.5,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 3.57,
+        "recency_maintenance": 4.78
       },
-      "raw_score": 66.99,
+      "raw_score": 61.15,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 66.99,
+      "final_score": 61.15,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     }
   ],
   "qualifying": [
@@ -393,7 +395,8 @@
       "final_score": 86.69,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "Rescue-Link",
@@ -449,7 +452,8 @@
       "final_score": 78.22,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "Cognee-powered-dev-context",
@@ -509,7 +513,8 @@
       "final_score": 72.62,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "ENV-entors",
@@ -566,7 +571,8 @@
       "final_score": 69.66,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "privacyshield",
@@ -621,7 +627,8 @@
       "final_score": 67.97,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "Manthan",
@@ -670,11 +677,14 @@
       },
       "raw_score": 66.99,
       "penalty_multiplier": 1.0,
-      "penalty_notes": [],
+      "penalty_notes": [
+        "excluded_from_featured_by_config"
+      ],
       "final_score": 66.99,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": false,
+      "featured_excluded": true
     },
     {
       "name": "PRO_CAD-python",
@@ -723,7 +733,8 @@
       "final_score": 61.15,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "vcet.edu.in",
@@ -772,7 +783,8 @@
       "final_score": 57.53,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Zero-Touch",
@@ -817,7 +829,8 @@
       "final_score": 57.18,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Mitra-Skill",
@@ -867,7 +880,8 @@
       "final_score": 54.16,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Abhaya",
@@ -917,7 +931,8 @@
       "final_score": 53.96,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Lets_Apply",
@@ -963,7 +978,8 @@
       "final_score": 42.29,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "auto_filler",
@@ -1007,7 +1023,8 @@
       "final_score": 41.85,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "sahil_rane_portfolio",
@@ -1051,7 +1068,8 @@
       "final_score": 40.89,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "RRR-Resume-Ranker-Recruiter-Frontend",
@@ -1098,7 +1116,8 @@
       "final_score": 40.06,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "RRR-Resume-Ranker-Recruiter-Backend",
@@ -1143,7 +1162,8 @@
       "final_score": 32.24,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "MovieTicketBookingSystem",
@@ -1188,7 +1208,8 @@
       "final_score": 31.16,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "trace-doctor",
@@ -1229,7 +1250,8 @@
       "final_score": 28.54,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "mdm_experiments",
@@ -1273,7 +1295,8 @@
       "final_score": 28.16,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     }
   ],
   "all_evaluated": [
@@ -1330,7 +1353,8 @@
       "final_score": 86.69,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "Rescue-Link",
@@ -1386,7 +1410,8 @@
       "final_score": 78.22,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "Cognee-powered-dev-context",
@@ -1446,7 +1471,8 @@
       "final_score": 72.62,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "ENV-entors",
@@ -1503,7 +1529,8 @@
       "final_score": 69.66,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "privacyshield",
@@ -1558,7 +1585,8 @@
       "final_score": 67.97,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "Manthan",
@@ -1607,11 +1635,14 @@
       },
       "raw_score": 66.99,
       "penalty_multiplier": 1.0,
-      "penalty_notes": [],
+      "penalty_notes": [
+        "excluded_from_featured_by_config"
+      ],
       "final_score": 66.99,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": true
+      "selected": false,
+      "featured_excluded": true
     },
     {
       "name": "PRO_CAD-python",
@@ -1660,7 +1691,8 @@
       "final_score": 61.15,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": true,
+      "featured_excluded": false
     },
     {
       "name": "vcet.edu.in",
@@ -1709,7 +1741,8 @@
       "final_score": 57.53,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Zero-Touch",
@@ -1754,7 +1787,8 @@
       "final_score": 57.18,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Mitra-Skill",
@@ -1804,7 +1838,8 @@
       "final_score": 54.16,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Abhaya",
@@ -1854,7 +1889,8 @@
       "final_score": 53.96,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Lets_Apply",
@@ -1900,7 +1936,8 @@
       "final_score": 42.29,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "auto_filler",
@@ -1944,7 +1981,8 @@
       "final_score": 41.85,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "sahil_rane_portfolio",
@@ -1988,7 +2026,8 @@
       "final_score": 40.89,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "RRR-Resume-Ranker-Recruiter-Frontend",
@@ -2035,7 +2074,8 @@
       "final_score": 40.06,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "RRR-Resume-Ranker-Recruiter-Backend",
@@ -2080,7 +2120,8 @@
       "final_score": 32.24,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "MovieTicketBookingSystem",
@@ -2125,7 +2166,8 @@
       "final_score": 31.16,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "trace-doctor",
@@ -2166,7 +2208,8 @@
       "final_score": 28.54,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "mdm_experiments",
@@ -2210,7 +2253,8 @@
       "final_score": 28.16,
       "qualified": true,
       "disqualification_reason": null,
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "devops-mini-project",
@@ -2257,7 +2301,8 @@
       "final_score": 22.3,
       "qualified": false,
       "disqualification_reason": "insufficient_source_code",
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "shikshasetu01",
@@ -2308,7 +2353,8 @@
       "final_score": 20.68,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "LeetCode_Submissions",
@@ -2349,7 +2395,8 @@
       "final_score": 20.18,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Sea-Level-Predictor",
@@ -2394,7 +2441,8 @@
       "final_score": 17.03,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Mean-Varience-standard-deviation",
@@ -2437,7 +2485,8 @@
       "final_score": 10.71,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Medical-Data-Visualizer",
@@ -2482,7 +2531,8 @@
       "final_score": 9.9,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Page-View-Time-Series-Visualizer",
@@ -2527,7 +2577,8 @@
       "final_score": 9.83,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     },
     {
       "name": "Demographic-Data-Analyzer",
@@ -2572,7 +2623,8 @@
       "final_score": 9.81,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
-      "selected": false
+      "selected": false,
+      "featured_excluded": false
     }
   ],
   "excluded": [
