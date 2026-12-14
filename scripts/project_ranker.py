@@ -454,6 +454,7 @@ def evaluate_repositories(
     min_src_files = int(selection_cfg.get("min_source_files", 3))
     min_src_bytes = int(selection_cfg.get("min_source_bytes", 500))
     exclude_set = {x.lower() for x in selection_cfg.get("exclude_repos", [])}
+    exclude_featured = {x.lower() for x in selection_cfg.get("exclude_from_featured", [])}
     include_forks = {x.lower() for x in selection_cfg.get("include_forks", [])}
     include_archived = bool(selection_cfg.get("include_archived", False))
     include_templates = bool(selection_cfg.get("include_templates", False))
@@ -532,10 +533,15 @@ def evaluate_repositories(
             r["name"].lower(),
         )
     )
-    selected = qualifying[:max_featured]
+    selected = [r for r in qualifying if r["name"].lower() not in exclude_featured][:max_featured]
     selected_names = {r["name"] for r in selected}
     for r in evaluated:
         r["selected"] = r["name"] in selected_names
+        if r["qualified"] and r["name"].lower() in exclude_featured:
+            r["featured_excluded"] = True
+            r["penalty_notes"].append("excluded_from_featured_by_config")
+        else:
+            r["featured_excluded"] = False
 
     evaluated.sort(key=lambda r: (-r["final_score"], r["name"].lower()))
 

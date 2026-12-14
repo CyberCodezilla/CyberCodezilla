@@ -203,3 +203,21 @@ def test_new_high_quality_repo_replaces_lower_ranked_featured_project():
         list(reversed([*existing_6, new_flagship])), trees, files, tech_map, "CyberCodezilla", cfg, now=NOW
     )
     assert [r["name"] for r in third_report["selected"]] == selected2
+
+
+def test_exclude_from_featured_promotes_next_qualifying_repo():
+    cfg = dict(load_profile_config()["selection"])
+    repos = [_repo(f"proj-{i}", stars=10 - i) for i in range(1, 8)]
+    trees = {r["name"]: _strong_tree() for r in repos}
+    files = {r["name"]: {"README.md": f"# {r['name']}\n\n## Overview\n\nModular engineering repo."} for r in repos}
+    tech_map = {r["name"]: [{"id": "python", "name": "Python", "category": "Programming Languages"}] for r in repos}
+
+    cfg["exclude_from_featured"] = ["proj-2"]
+    report = evaluate_repositories(repos, trees, files, tech_map, "CyberCodezilla", cfg, now=NOW)
+    selected_names = [r["name"] for r in report["selected"]]
+    assert len(selected_names) == 6
+    assert "proj-2" not in selected_names
+    assert "proj-7" in selected_names
+    proj2_entry = next(r for r in report["qualifying"] if r["name"] == "proj-2")
+    assert proj2_entry["featured_excluded"] is True
+    assert "excluded_from_featured_by_config" in proj2_entry["penalty_notes"]
