@@ -17,12 +17,12 @@ I'm an engineering student in Mumbai who enjoys building full-stack systems, dev
 ## Selected work
 
 <!-- AUTONOMOUS-PROJECTS:START -->
-<a href="https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ"><img src="./assets/project-1.svg" width="100%" alt="Telemetry_Health_SIGNOZ — SIGNOZ POWERED DASHBOARD :" /></a>
-<a href="https://github.com/CyberCodezilla/Rescue-Link"><img src="./assets/project-2.svg" width="100%" alt="Rescue-Link — Life-saving infrastructure for disasters, floods, earthquakes & network blackouts. Built on…" /></a>
-<a href="https://github.com/CyberCodezilla/Cognee-powered-dev-context"><img src="./assets/project-3.svg" width="100%" alt="Cognee-powered-dev-context — dev·context is a full-stack developer context engine that captures your coding sessions, ingests them…" /></a>
+<a href="https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ"><img src="./assets/project-1.svg" width="100%" alt="Telemetry_Health_SIGNOZ — A production-grade OpenTelemetry Collector processor + AI-powered control plane that…" /></a>
+<a href="https://github.com/CyberCodezilla/Rescue-Link"><img src="./assets/project-2.svg" width="100%" alt="Rescue-Link — Life-saving infrastructure for disasters, floods, earthquakes & network blackouts Built on AWS…" /></a>
+<a href="https://github.com/CyberCodezilla/Cognee-powered-dev-context"><img src="./assets/project-3.svg" width="100%" alt="Cognee-powered-dev-context — A full-stack developer context engine that captures your coding sessions, builds semantic…" /></a>
 <a href="https://github.com/CyberCodezilla/ENV-entors"><img src="./assets/project-4.svg" width="100%" alt="ENV-entors — Every route tells a story. Read it before you leave." /></a>
-<a href="https://github.com/CyberCodezilla/Manthan"><img src="./assets/project-5.svg" width="100%" alt="Manthan — The operations layer for revenue disputes. Settles chargebacks, refund requests, and failed payments in…" /></a>
-<a href="https://github.com/CyberCodezilla/PRO_CAD-python"><img src="./assets/project-6.svg" width="100%" alt="PRO_CAD-python — In traditional manufacturing and mechanical engineering, there is a massive friction point between 2D…" /></a>
+<a href="https://github.com/CyberCodezilla/privacyshield"><img src="./assets/project-5.svg" width="100%" alt="privacyshield — Empowering Enterprise AI Adoption with Zero Data Leakage. PrivacyShield is a high-performance…" /></a>
+<a href="https://github.com/CyberCodezilla/Manthan"><img src="./assets/project-6.svg" width="100%" alt="Manthan — The operations layer for revenue disputes. Settles chargebacks, refund requests, and failed…" /></a>
 
 <sub>Autonomously ranked from public repositories (6 selected). See the <a href="./reports/project-selection.md">transparent scoring methodology &amp; report</a>.</sub>
 <!-- AUTONOMOUS-PROJECTS:END -->
@@ -30,7 +30,7 @@ I'm an engineering student in Mumbai who enjoys building full-stack systems, dev
 ## Tools I reach for
 
 <!-- AUTONOMOUS-TOOLS:START -->
-<img src="./assets/tools.svg" width="100%" alt="Programming Languages: Python, TypeScript, JavaScript, PHP, Go, Java; Frontend Development: React, Tailwind CSS, Vite, Next.js, CSS, Expo, React Native; Backend & APIs: FastAPI, Express, Node.js, Flask, gRPC, OpenTelemetry; Databases & Storage: PostgreSQL, DynamoDB, Apache Kafka, ClickHouse, Redis, SQLAlchemy, SQLite; AI, ML & Data Science: NumPy, Pandas, Scikit-Learn, SciPy, Transformers, MediaPipe, ONNX Runtime, OpenCV, PyTorch, XGBoost; DevOps & Infrastructure: GitHub Actions, Docker, Kubernetes, Nginx, Prometheus, Terraform; Cloud & Deployment: Vercel, AWS; Testing & Quality: ESLint, Pytest, Vitest, Jest, Prettier, Ruff; Development Tools: Git, VS Code, Alembic, OpenAPI, uv; CAD & Engineering Tools: build123d, ezdxf, OpenGL, Shapely, Trimesh" />
+<img src="./assets/tools.svg" width="100%" alt="Programming Languages: JavaScript, Python, TypeScript, PHP, Go, Java; Frontend Development: CSS, React, HTML, Tailwind CSS, Vite, Next.js, Expo, React Native; Backend & APIs: FastAPI, Express, Node.js, Flask, gRPC, OpenTelemetry; Databases & Storage: PostgreSQL, DynamoDB, Apache Kafka, ClickHouse, Redis, SQLAlchemy, SQLite; AI, ML & Data Science: NumPy, Pandas, Scikit-Learn, SciPy, Transformers, MediaPipe, ONNX Runtime, OpenCV, PyTorch, XGBoost; DevOps & Infrastructure: GitHub Actions, Docker, Kubernetes, Nginx, Prometheus, Terraform; Cloud & Deployment: Vercel, AWS; Testing & Quality: ESLint, Pytest, Vitest, Jest, Prettier, Ruff; Development Tools: Git, VS Code, Alembic, OpenAPI, uv; CAD & Engineering Tools: build123d, ezdxf, OpenGL, Shapely, Trimesh" />
 
 <sub>Verified directly from repository manifests, configs, workflows, and GitHub Linguist data. See <a href="./reports/tech-evidence.md">detection evidence</a>.</sub>
 <!-- AUTONOMOUS-TOOLS:END -->

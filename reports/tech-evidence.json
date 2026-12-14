@@ -1,9 +1,150 @@
 {
-  "generated_at": "2026-12-14T13:56:55Z",
+  "generated_at": "2026-12-14T15:20:14Z",
   "categories": [
     {
       "category": "Programming Languages",
       "items": [
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "scopes": [
+            "runtime"
+          ],
+          "repo_count": 16,
+          "repos": [
+            "Abhaya",
+            "auto_filler",
+            "Cognee-powered-dev-context",
+            "ENV-entors",
+            "Lets_Apply",
+            "Manthan",
+            "mdm_experiments",
+            "Mitra-Skill",
+            "MovieTicketBookingSystem",
+            "privacyshield",
+            "Rescue-Link",
+            "RRR-Resume-Ranker-Recruiter-Frontend",
+            "sahil_rane_portfolio",
+            "shikshasetu01",
+            "Telemetry_Health_SIGNOZ",
+            "vcet.edu.in"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "Abhaya",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (13436 B)"
+            },
+            {
+              "repo": "auto_filler",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (200905 B)"
+            },
+            {
+              "repo": "Cognee-powered-dev-context",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (1132 B)"
+            },
+            {
+              "repo": "ENV-entors",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (302 B)"
+            },
+            {
+              "repo": "Lets_Apply",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2358 B)"
+            },
+            {
+              "repo": "Manthan",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (616 B)"
+            },
+            {
+              "repo": "mdm_experiments",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (9156 B)"
+            },
+            {
+              "repo": "Mitra-Skill",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (1250 B)"
+            },
+            {
+              "repo": "MovieTicketBookingSystem",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2456 B)"
+            },
+            {
+              "repo": "privacyshield",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (621067 B)"
+            },
+            {
+              "repo": "Rescue-Link",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (6606 B)"
+            },
+            {
+              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (200888 B)"
+            },
+            {
+              "repo": "sahil_rane_portfolio",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (148720 B)"
+            },
+            {
+              "repo": "shikshasetu01",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (574476 B)"
+            },
+            {
+              "repo": "Telemetry_Health_SIGNOZ",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2211 B)"
+            },
+            {
+              "repo": "vcet.edu.in",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (29415 B)"
+            }
+          ]
+        },
         {
           "id": "python",
           "name": "Python",
@@ -433,6 +574,13 @@
             },
             {
               "repo": "Cognee-powered-dev-context",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Python (201426 B)"
+            },
+            {
+              "repo": "Cognee-powered-dev-context",
               "file": "mcp/install.py",
               "source_type": "file_pattern",
               "dependency_scope": "config",
@@ -464,7 +612,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (43200 B)"
+              "matched_token": "Python (6610 B)"
             },
             {
               "repo": "Demographic-Data-Analyzer",
@@ -499,7 +647,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (5000 B)"
+              "matched_token": "Python (1807 B)"
             },
             {
               "repo": "devops-mini-project",
@@ -514,6 +662,13 @@
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "*.py"
+            },
+            {
+              "repo": "ENV-entors",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Python (16901 B)"
             },
             {
               "repo": "ENV-entors",
@@ -836,6 +991,13 @@
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "*.py"
+            },
+            {
+              "repo": "Manthan",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Python (1711991 B)"
             },
             {
               "repo": "Manthan",
@@ -1227,7 +1389,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (5000 B)"
+              "matched_token": "Python (2177 B)"
             },
             {
               "repo": "Mean-Varience-standard-deviation",
@@ -1255,7 +1417,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (162600 B)"
+              "matched_token": "Python (4659 B)"
             },
             {
               "repo": "Medical-Data-Visualizer",
@@ -1290,7 +1452,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (63800 B)"
+              "matched_token": "Python (9010 B)"
             },
             {
               "repo": "Page-View-Time-Series-Visualizer",
@@ -1349,6 +1511,13 @@
               "matched_token": "requirements*.txt"
             },
             {
+              "repo": "privacyshield",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Python (2768 B)"
+            },
+            {
               "repo": "PRO_CAD-python",
               "file": "build_dist.py",
               "source_type": "file_pattern",
@@ -1367,7 +1536,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (575700 B)"
+              "matched_token": "Python (697305 B)"
             },
             {
               "repo": "PRO_CAD-python",
@@ -1780,7 +1949,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (13700 B)"
+              "matched_token": "Python (27574 B)"
             },
             {
               "repo": "RRR-Resume-Ranker-Recruiter-Backend",
@@ -1846,11 +2015,18 @@
               "matched_token": "*.py"
             },
             {
+              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Python (5036 B)"
+            },
+            {
               "repo": "Sea-Level-Predictor",
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (9100 B)"
+              "matched_token": "Python (11139 B)"
             },
             {
               "repo": "Sea-Level-Predictor",
@@ -1882,6 +2058,13 @@
             },
             {
               "repo": "Telemetry_Health_SIGNOZ",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Python (3506 B)"
+            },
+            {
+              "repo": "Telemetry_Health_SIGNOZ",
               "file": "sdk-clients/ai-agent-demo/agent.py",
               "source_type": "file_pattern",
               "dependency_scope": "config",
@@ -1893,6 +2076,13 @@
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "requirements*.txt"
+            },
+            {
+              "repo": "trace-doctor",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Python (8350 B)"
             },
             {
               "repo": "trace-doctor",
@@ -1976,7 +2166,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (31500 B)"
+              "matched_token": "Python (1040761 B)"
             },
             {
               "repo": "Zero-Touch",
@@ -2604,7 +2794,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (361900 B)"
+              "matched_token": "TypeScript (286023 B)"
             },
             {
               "repo": "Abhaya",
@@ -2653,7 +2843,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (330000 B)"
+              "matched_token": "TypeScript (362001 B)"
             },
             {
               "repo": "ENV-entors",
@@ -2674,7 +2864,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (62300 B)"
+              "matched_token": "TypeScript (425815 B)"
             },
             {
               "repo": "ENV-entors",
@@ -2723,7 +2913,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (63700 B)"
+              "matched_token": "TypeScript (211376 B)"
             },
             {
               "repo": "Lets_Apply",
@@ -2738,6 +2928,13 @@
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "tsconfig.json"
+            },
+            {
+              "repo": "Manthan",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "TypeScript (1127875 B)"
             },
             {
               "repo": "Manthan",
@@ -2772,7 +2969,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (74800 B)"
+              "matched_token": "TypeScript (1012491 B)"
             },
             {
               "repo": "Mitra-Skill",
@@ -2829,6 +3026,13 @@
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "tsconfig.json"
+            },
+            {
+              "repo": "privacyshield",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "TypeScript (251982 B)"
             },
             {
               "repo": "Rescue-Link",
@@ -2891,7 +3095,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (116600 B)"
+              "matched_token": "TypeScript (748064 B)"
             },
             {
               "repo": "Rescue-Link",
@@ -2964,18 +3168,25 @@
               "matched_token": "tsconfig.*.json"
             },
             {
+              "repo": "Telemetry_Health_SIGNOZ",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "TypeScript (158223 B)"
+            },
+            {
               "repo": "trace-doctor",
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (5000 B)"
+              "matched_token": "TypeScript (13519 B)"
             },
             {
               "repo": "vcet.edu.in",
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (75828500 B)"
+              "matched_token": "TypeScript (4786638 B)"
             },
             {
               "repo": "vcet.edu.in",
@@ -2990,51 +3201,6 @@
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "tsconfig.json"
-            }
-          ]
-        },
-        {
-          "id": "javascript",
-          "name": "JavaScript",
-          "scopes": [
-            "runtime"
-          ],
-          "repo_count": 4,
-          "repos": [
-            "auto_filler",
-            "privacyshield",
-            "RRR-Resume-Ranker-Recruiter-Frontend",
-            "shikshasetu01"
-          ],
-          "icon_source": "cached_official",
-          "evidence": [
-            {
-              "repo": "auto_filler",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (22600 B)"
-            },
-            {
-              "repo": "privacyshield",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (12423900 B)"
-            },
-            {
-              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (36600 B)"
-            },
-            {
-              "repo": "shikshasetu01",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (2784100 B)"
             }
           ]
         },
@@ -3056,14 +3222,14 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "PHP (231400 B)"
+              "matched_token": "PHP (14706 B)"
             },
             {
               "repo": "MovieTicketBookingSystem",
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "PHP (12300 B)"
+              "matched_token": "PHP (133459 B)"
             }
           ]
         },
@@ -3099,7 +3265,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Go (3095400 B)"
+              "matched_token": "Go (369754 B)"
             },
             {
               "repo": "Telemetry_Health_SIGNOZ",
@@ -3127,7 +3293,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Java (5000 B)"
+              "matched_token": "Java (3694 B)"
             }
           ]
         }
@@ -3136,6 +3302,139 @@
     {
       "category": "Frontend Development",
       "items": [
+        {
+          "id": "css3",
+          "name": "CSS",
+          "scopes": [
+            "runtime"
+          ],
+          "repo_count": 15,
+          "repos": [
+            "auto_filler",
+            "Cognee-powered-dev-context",
+            "ENV-entors",
+            "Lets_Apply",
+            "Manthan",
+            "mdm_experiments",
+            "Mitra-Skill",
+            "MovieTicketBookingSystem",
+            "privacyshield",
+            "Rescue-Link",
+            "RRR-Resume-Ranker-Recruiter-Frontend",
+            "sahil_rane_portfolio",
+            "shikshasetu01",
+            "Telemetry_Health_SIGNOZ",
+            "vcet.edu.in"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "auto_filler",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (26727 B)"
+            },
+            {
+              "repo": "Cognee-powered-dev-context",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (22306 B)"
+            },
+            {
+              "repo": "ENV-entors",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (3167 B)"
+            },
+            {
+              "repo": "Lets_Apply",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (4707 B)"
+            },
+            {
+              "repo": "Manthan",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (21435 B)"
+            },
+            {
+              "repo": "mdm_experiments",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (14034 B)"
+            },
+            {
+              "repo": "Mitra-Skill",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (10265 B)"
+            },
+            {
+              "repo": "MovieTicketBookingSystem",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (32945 B)"
+            },
+            {
+              "repo": "privacyshield",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (55624 B)"
+            },
+            {
+              "repo": "Rescue-Link",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (7389 B)"
+            },
+            {
+              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (1261 B)"
+            },
+            {
+              "repo": "sahil_rane_portfolio",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (216041 B)"
+            },
+            {
+              "repo": "shikshasetu01",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (79430 B)"
+            },
+            {
+              "repo": "Telemetry_Health_SIGNOZ",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (26844 B)"
+            },
+            {
+              "repo": "vcet.edu.in",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (39781 B)"
+            }
+          ]
+        },
         {
           "id": "react",
           "name": "React",
@@ -3369,6 +3668,99 @@
               "source_type": "npm_dependency",
               "dependency_scope": "runtime",
               "matched_token": "react-dom"
+            }
+          ]
+        },
+        {
+          "id": "html5",
+          "name": "HTML",
+          "scopes": [
+            "runtime"
+          ],
+          "repo_count": 10,
+          "repos": [
+            "auto_filler",
+            "Lets_Apply",
+            "Manthan",
+            "mdm_experiments",
+            "privacyshield",
+            "RRR-Resume-Ranker-Recruiter-Frontend",
+            "sahil_rane_portfolio",
+            "shikshasetu01",
+            "Telemetry_Health_SIGNOZ",
+            "vcet.edu.in"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "auto_filler",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (45228 B)"
+            },
+            {
+              "repo": "Lets_Apply",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (608 B)"
+            },
+            {
+              "repo": "Manthan",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (1197 B)"
+            },
+            {
+              "repo": "mdm_experiments",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (13368 B)"
+            },
+            {
+              "repo": "privacyshield",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (60130 B)"
+            },
+            {
+              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (854 B)"
+            },
+            {
+              "repo": "sahil_rane_portfolio",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (193720 B)"
+            },
+            {
+              "repo": "shikshasetu01",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (1349 B)"
+            },
+            {
+              "repo": "Telemetry_Health_SIGNOZ",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (576 B)"
+            },
+            {
+              "repo": "vcet.edu.in",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "HTML (11746 B)"
             }
           ]
         },
@@ -3740,27 +4132,6 @@
               "source_type": "npm_dependency",
               "dependency_scope": "runtime",
               "matched_token": "next"
-            }
-          ]
-        },
-        {
-          "id": "css3",
-          "name": "CSS",
-          "scopes": [
-            "runtime"
-          ],
-          "repo_count": 1,
-          "repos": [
-            "sahil_rane_portfolio"
-          ],
-          "icon_source": "cached_official",
-          "evidence": [
-            {
-              "repo": "sahil_rane_portfolio",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "CSS (624900 B)"
             }
           ]
         },

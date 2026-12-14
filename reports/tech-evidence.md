@@ -1,6 +1,6 @@
 # Verified Technology Stack Evidence
 
-**Generated:** `2026-12-14T13:56:55Z`
+**Generated:** `2026-12-14T15:20:14Z`
 
 Every technology shown on the profile is derived strictly from repository Linguist statistics, dependency manifests, configuration files, container/IaC definitions, or CI/CD workflows.
 
@@ -8,22 +8,23 @@ Every technology shown on the profile is derived strictly from repository Lingui
 
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
-| **Python** | config, runtime | 16 | `cached_official` | `Cognee-powered-dev-context/backend/alembic/env.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/38133ec623ec_add_index_on_session_status_and_.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/ffc38f9edfce_add_is_encrypted_to_session.py` (*.py); `Cognee-powered-dev-context/backend/app/__init__.py` (*.py); +359 more |
-| **TypeScript** | config, dev, runtime | 11 | `cached_official` | `Abhaya/github-linguist` (TypeScript (361900 B)); `Abhaya/package.json` (typescript); `Abhaya/tsconfig.json` (tsconfig.json); `Cognee-powered-dev-context/extension/package.json` (typescript); +52 more |
-| **JavaScript** | runtime | 4 | `cached_official` | `auto_filler/github-linguist` (JavaScript (22600 B)); `privacyshield/github-linguist` (JavaScript (12423900 B)); `RRR-Resume-Ranker-Recruiter-Frontend/github-linguist` (JavaScript (36600 B)); `shikshasetu01/github-linguist` (JavaScript (2784100 B)) |
-| **PHP** | runtime | 2 | `cached_official` | `mdm_experiments/github-linguist` (PHP (231400 B)); `MovieTicketBookingSystem/github-linguist` (PHP (12300 B)) |
-| **Go** | config, runtime | 1 | `cached_official` | `Telemetry_Health_SIGNOZ/connector/go.mod` (go.mod); `Telemetry_Health_SIGNOZ/control-plane/go.mod` (go.mod); `Telemetry_Health_SIGNOZ/github-linguist` (Go (3095400 B)); `Telemetry_Health_SIGNOZ/processor/go.mod` (go.mod) |
-| **Java** | runtime | 1 | `cached_official` | `LeetCode_Submissions/github-linguist` (Java (5000 B)) |
+| **JavaScript** | runtime | 16 | `cached_official` | `Abhaya/github-linguist` (JavaScript (13436 B)); `auto_filler/github-linguist` (JavaScript (200905 B)); `Cognee-powered-dev-context/github-linguist` (JavaScript (1132 B)); `ENV-entors/github-linguist` (JavaScript (302 B)); +12 more |
+| **Python** | config, runtime | 16 | `cached_official` | `Cognee-powered-dev-context/backend/alembic/env.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/38133ec623ec_add_index_on_session_status_and_.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/ffc38f9edfce_add_is_encrypted_to_session.py` (*.py); `Cognee-powered-dev-context/backend/app/__init__.py` (*.py); +366 more |
+| **TypeScript** | config, dev, runtime | 11 | `cached_official` | `Abhaya/github-linguist` (TypeScript (286023 B)); `Abhaya/package.json` (typescript); `Abhaya/tsconfig.json` (tsconfig.json); `Cognee-powered-dev-context/extension/package.json` (typescript); +55 more |
+| **PHP** | runtime | 2 | `cached_official` | `mdm_experiments/github-linguist` (PHP (14706 B)); `MovieTicketBookingSystem/github-linguist` (PHP (133459 B)) |
+| **Go** | config, runtime | 1 | `cached_official` | `Telemetry_Health_SIGNOZ/connector/go.mod` (go.mod); `Telemetry_Health_SIGNOZ/control-plane/go.mod` (go.mod); `Telemetry_Health_SIGNOZ/github-linguist` (Go (369754 B)); `Telemetry_Health_SIGNOZ/processor/go.mod` (go.mod) |
+| **Java** | runtime | 1 | `cached_official` | `LeetCode_Submissions/github-linguist` (Java (3694 B)) |
 
 ## Frontend Development
 
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
+| **CSS** | runtime | 15 | `cached_official` | `auto_filler/github-linguist` (CSS (26727 B)); `Cognee-powered-dev-context/github-linguist` (CSS (22306 B)); `ENV-entors/github-linguist` (CSS (3167 B)); `Lets_Apply/github-linguist` (CSS (4707 B)); +11 more |
 | **React** | runtime | 13 | `cached_official` | `Abhaya/package.json` (react); `Abhaya/package.json` (react-dom); `Cognee-powered-dev-context/frontend/package.json` (react); `Cognee-powered-dev-context/frontend/package.json` (react-dom); +26 more |
+| **HTML** | runtime | 10 | `cached_official` | `auto_filler/github-linguist` (HTML (45228 B)); `Lets_Apply/github-linguist` (HTML (608 B)); `Manthan/github-linguist` (HTML (1197 B)); `mdm_experiments/github-linguist` (HTML (13368 B)); +6 more |
 | **Tailwind CSS** | config, dev, runtime | 9 | `cached_official` | `Cognee-powered-dev-context/frontend/package.json` (@tailwindcss/postcss); `Cognee-powered-dev-context/frontend/package.json` (tailwindcss); `ENV-entors/apps/web/package.json` (tailwindcss); `ENV-entors/apps/web/tailwind.config.ts` (tailwind.config.ts); +14 more |
 | **Vite** | config, dev | 8 | `cached_official` | `Manthan/manthan-ui/package.json` (vite); `Manthan/manthan-ui/vite.config.ts` (vite.config.ts); `mdm_experiments/Experiment-08/code/package.json` (vite); `mdm_experiments/Experiment-08/code/vite.config.js` (vite.config.js); +14 more |
 | **Next.js** | config, runtime | 3 | `cached_official` | `Cognee-powered-dev-context/frontend/next.config.ts` (next.config.ts); `Cognee-powered-dev-context/frontend/package.json` (next); `ENV-entors/apps/web/next.config.mjs` (next.config.mjs); `ENV-entors/apps/web/package.json` (next); +4 more |
-| **CSS** | runtime | 1 | `cached_official` | `sahil_rane_portfolio/github-linguist` (CSS (624900 B)) |
 | **Expo** | config, runtime | 1 | `cached_official` | `Abhaya/app.json` (app.json); `Abhaya/eas.json` (eas.json); `Abhaya/package.json` (expo); `Abhaya/package.json` (expo-router) |
 | **React Native** | runtime | 1 | `cached_official` | `Abhaya/package.json` (react-native) |
 

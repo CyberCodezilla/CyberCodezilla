@@ -1,18 +1,16 @@
 {
-  "semantic_hash": "2daf65200498c0237f1c3aade07b323c501fc5f4fe8823ed6bc06f413a9ee84b",
-  "updated_at": "2026-12-14T13:56:55Z",
+  "semantic_hash": "9dd1d2dbb0cb3e309101e3e81f49cf9ab5bea5431612860c9b5dfc31e5cf5944",
+  "updated_at": "2026-12-14T15:20:14Z",
   "renderer_version": "2.0.0",
   "analytics": {
     "login": "CyberCodezilla",
     "name": "SAHIL SURESH RANE",
+    "bio": "\u2728New in everything feels interesting \u2728",
+    "website_url": "https://sahil-rane-portfolio.vercel.app/",
     "public_repos": 34,
     "followers": 3,
     "following": 1,
     "calendar_days": [
-      [
-        "2025-12-14",
-        0
-      ],
       [
         "2025-12-15",
         0
@@ -367,7 +365,7 @@
       ],
       [
         "2026-03-13",
-        4
+        3
       ],
       [
         "2026-03-14",
@@ -1459,36 +1457,51 @@
       ],
       [
         "2026-12-11",
-        0
+        3
       ],
       [
         "2026-12-12",
-        0
+        4
       ],
       [
         "2026-12-13",
-        0
+        7
       ],
       [
         "2026-12-14",
-        0
+        5
       ]
     ],
-    "contributions_12m_total": 1655,
-    "restricted_contributions_12m": 0,
-    "authored_prs_total": null,
-    "authored_issues_total": null,
+    "contributions_12m_total": 1673,
+    "restricted_contributions_12m": 125,
+    "commit_contributions_12m": 1484,
+    "pr_contributions_12m": 22,
+    "issue_contributions_12m": 9,
+    "review_contributions_12m": 0,
+    "authored_prs_total": 22,
+    "authored_issues_total": 9,
     "public_stars_total": 7,
     "public_forks_total": 8,
     "active_repos_count": 30,
     "language_totals": {
-      "TypeScript": 76842800,
-      "JavaScript": 15267200,
-      "Go": 3095400,
-      "Python": 909600,
-      "CSS": 624900,
-      "PHP": 243700,
-      "Java": 5000
+      "TypeScript": 9384007,
+      "Python": 3751020,
+      "JavaScript": 1814994,
+      "CSS": 561956,
+      "Go": 369754,
+      "HTML": 328776,
+      "PHP": 148165,
+      "PowerShell": 26326,
+      "PLpgSQL": 21184,
+      "Dockerfile": 5635,
+      "HCL": 4729,
+      "Shell": 4427,
+      "Java": 3694,
+      "XSLT": 1924,
+      "Batchfile": 1307,
+      "Mako": 704,
+      "Makefile": 593,
+      "Go Template": 526
     }
   },
   "selected_projects": [
@@ -1496,8 +1509,8 @@
     "Rescue-Link",
     "Cognee-powered-dev-context",
     "ENV-entors",
-    "Manthan",
-    "PRO_CAD-python"
+    "privacyshield",
+    "Manthan"
   ],
-  "detected_tech_count": 60
+  "detected_tech_count": 61
 }
