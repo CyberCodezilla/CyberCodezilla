@@ -1,0 +1,57 @@
+{
+  "username": "CyberCodezilla",
+  "display_name": "Sahil S. Rane",
+  "role_line": "Engineering student  /  Full-stack & systems developer",
+  "tagline": "Building software that turns ideas into systems.",
+  "location": "MUMBAI, INDIA",
+  "discipline_badge": "CSE / DATA SCIENCE",
+  "hero_eyebrow": "CYBERCODEZILLA  /  DEVELOPER PROFILE",
+  "contact_links": [
+    {
+      "label": "Portfolio",
+      "url": "https://sahil-rane-portfolio.vercel.app/"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sahil-rane-6a539132b/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:sahil.s.rane13012007@gmail.com"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/itz_.sahil_13"
+    }
+  ],
+  "selection": {
+    "max_featured": 6,
+    "min_qualification_score": 25.0,
+    "min_source_files": 3,
+    "min_source_bytes": 500,
+    "exclude_repos": [],
+    "include_forks": [],
+    "include_archived": false,
+    "include_templates": false,
+    "include_private": false,
+    "recency_half_life_days": 180.0
+  },
+  "tech_detection": {
+    "min_linguist_bytes": 3000,
+    "min_linguist_share": 0.005,
+    "exclude_linguist_languages": [
+      "Batchfile",
+      "Makefile",
+      "Procfile",
+      "Rich Text Format",
+      "TeX",
+      "PLpgSQL"
+    ],
+    "cache_remote_logos": true,
+    "logo_fetch_timeout_seconds": 8
+  },
+  "analytics": {
+    "max_languages": 8,
+    "calendar_days": 365
+  }
+}

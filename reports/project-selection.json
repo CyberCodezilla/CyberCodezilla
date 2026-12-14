@@ -1,0 +1,2687 @@
+{
+  "generated_at": "2026-12-14T13:56:55Z",
+  "disclaimer": "Heuristic scores measure observable repository structure, modularity, testing, CI/CD, documentation, security hygiene, community signals, and maintenance activity. They are not a complete assessment of runtime correctness or true engineering quality.",
+  "selected": [
+    {
+      "name": "Telemetry_Health_SIGNOZ",
+      "html_url": "https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ",
+      "homepage": "http://13.60.189.115:5173/",
+      "primary_language": "Go",
+      "domain_label": "OBSERVABILITY & SYSTEMS",
+      "summary": "SIGNOZ POWERED DASHBOARD :",
+      "top_stack": [
+        "Go",
+        "Python",
+        "TypeScript",
+        "React"
+      ],
+      "highlights": [
+        "18 test files",
+        "CI/CD",
+        "Docker/IaC",
+        "2 stars"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-07-26T12:43:00Z",
+      "effective_source_files": 86,
+      "effective_source_bytes": 489236,
+      "test_files_count": 18,
+      "workflow_files_count": 3,
+      "architecture_dirs": [
+        "api",
+        "cmd",
+        "components",
+        "connector",
+        "control-plane",
+        "engine",
+        "internal",
+        "models",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.78,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 10.0,
+        "cicd_deployment": 13.0,
+        "documentation_quality": 12.0,
+        "security_quality": 4.5,
+        "community_ecosystem": 2.42,
+        "recency_maintenance": 3.42
+      },
+      "raw_score": 76.12,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 76.12,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Rescue-Link",
+      "html_url": "https://github.com/CyberCodezilla/Rescue-Link",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "FULL-STACK WEB PLATFORM",
+      "summary": "Life-saving infrastructure for disasters, floods, earthquakes & network blackouts. Built on\u2026",
+      "top_stack": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "28 test files",
+        "CI/CD",
+        "Updated Dec 2026"
+      ],
+      "stars": 0,
+      "forks": 1,
+      "pushed_at": "2026-12-11T02:54:00Z",
+      "effective_source_files": 155,
+      "effective_source_bytes": 665074,
+      "test_files_count": 28,
+      "workflow_files_count": 2,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "apps",
+        "components",
+        "hooks",
+        "lambda",
+        "lib",
+        "packages",
+        "routes",
+        "services",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.91,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 7.0,
+        "documentation_quality": 6.0,
+        "security_quality": 6.0,
+        "community_ecosystem": 2.53,
+        "recency_maintenance": 6.9
+      },
+      "raw_score": 73.34,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 73.34,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Cognee-powered-dev-context",
+      "html_url": "https://github.com/CyberCodezilla/Cognee-powered-dev-context",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "dev\u00b7context is a full-stack developer context engine that captures your coding sessions, ingests them\u2026",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "Next.js",
+        "React"
+      ],
+      "highlights": [
+        "9 test files",
+        "CI/CD",
+        "Docker",
+        "1 star"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-07-04T22:40:23Z",
+      "effective_source_files": 120,
+      "effective_source_bytes": 562736,
+      "test_files_count": 9,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "backend",
+        "cli",
+        "components",
+        "core",
+        "extension",
+        "frontend",
+        "hooks",
+        "lib",
+        "models",
+        "services",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.84,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 12.75,
+        "cicd_deployment": 7.5,
+        "documentation_quality": 6.0,
+        "security_quality": 6.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 3.21
+      },
+      "raw_score": 67.82,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 67.82,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "ENV-entors",
+      "html_url": "https://github.com/CyberCodezilla/ENV-entors",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "Every route tells a story. Read it before you leave.",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "Next.js",
+        "React"
+      ],
+      "highlights": [
+        "15 test files",
+        "CI/CD",
+        "Updated Oct 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-11T13:34:31Z",
+      "effective_source_files": 115,
+      "effective_source_bytes": 405234,
+      "test_files_count": 15,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "apps",
+        "components",
+        "engine",
+        "hooks",
+        "lambda",
+        "lib",
+        "ml",
+        "packages",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.69,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 4.5,
+        "documentation_quality": 6.0,
+        "security_quality": 5.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 4.32
+      },
+      "raw_score": 64.51,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 64.51,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Manthan",
+      "html_url": "https://github.com/CyberCodezilla/Manthan",
+      "homepage": "https://manthan.quest",
+      "primary_language": null,
+      "domain_label": "FULL-STACK WEB PLATFORM",
+      "summary": "The operations layer for revenue disputes. Settles chargebacks, refund requests, and failed payments in\u2026",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "React",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "2 test files",
+        "Docker",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-05T04:42:23Z",
+      "effective_source_files": 166,
+      "effective_source_bytes": 2299834,
+      "test_files_count": 2,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "agent",
+        "api",
+        "app",
+        "components",
+        "lib",
+        "services",
+        "src",
+        "workers"
+      ],
+      "breakdown": {
+        "architecture_modularity": 20.0,
+        "implementation_depth": 9.5,
+        "testing_infrastructure": 8.17,
+        "cicd_deployment": 5.0,
+        "documentation_quality": 10.5,
+        "security_quality": 5.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.72
+      },
+      "raw_score": 59.89,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 59.89,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "PRO_CAD-python",
+      "html_url": "https://github.com/CyberCodezilla/PRO_CAD-python",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "CAD & 3D ENGINEERING",
+      "summary": "In traditional manufacturing and mechanical engineering, there is a massive friction point between 2D\u2026",
+      "top_stack": [
+        "Python",
+        "NumPy",
+        "OpenCV",
+        "SciPy"
+      ],
+      "highlights": [
+        "15 test files",
+        "CI/CD",
+        "1 star",
+        "Updated Aug 2026"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-08-30T17:30:16Z",
+      "effective_source_files": 43,
+      "effective_source_bytes": 510173,
+      "test_files_count": 15,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "engine",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 14.3,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 2.5,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 4.78
+      },
+      "raw_score": 55.1,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 55.1,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    }
+  ],
+  "qualifying": [
+    {
+      "name": "Telemetry_Health_SIGNOZ",
+      "html_url": "https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ",
+      "homepage": "http://13.60.189.115:5173/",
+      "primary_language": "Go",
+      "domain_label": "OBSERVABILITY & SYSTEMS",
+      "summary": "SIGNOZ POWERED DASHBOARD :",
+      "top_stack": [
+        "Go",
+        "Python",
+        "TypeScript",
+        "React"
+      ],
+      "highlights": [
+        "18 test files",
+        "CI/CD",
+        "Docker/IaC",
+        "2 stars"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-07-26T12:43:00Z",
+      "effective_source_files": 86,
+      "effective_source_bytes": 489236,
+      "test_files_count": 18,
+      "workflow_files_count": 3,
+      "architecture_dirs": [
+        "api",
+        "cmd",
+        "components",
+        "connector",
+        "control-plane",
+        "engine",
+        "internal",
+        "models",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.78,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 10.0,
+        "cicd_deployment": 13.0,
+        "documentation_quality": 12.0,
+        "security_quality": 4.5,
+        "community_ecosystem": 2.42,
+        "recency_maintenance": 3.42
+      },
+      "raw_score": 76.12,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 76.12,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Rescue-Link",
+      "html_url": "https://github.com/CyberCodezilla/Rescue-Link",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "FULL-STACK WEB PLATFORM",
+      "summary": "\ud83c\udd98 Life-saving infrastructure for disasters, floods, earthquakes & network blackouts \ud83c\udfc6 Built on AWS \u2014\u2026",
+      "top_stack": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "28 test files",
+        "CI/CD",
+        "Updated Dec 2026"
+      ],
+      "stars": 0,
+      "forks": 1,
+      "pushed_at": "2026-12-11T02:54:00Z",
+      "effective_source_files": 155,
+      "effective_source_bytes": 665074,
+      "test_files_count": 28,
+      "workflow_files_count": 2,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "apps",
+        "components",
+        "hooks",
+        "lambda",
+        "lib",
+        "packages",
+        "routes",
+        "services",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.91,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 7.0,
+        "documentation_quality": 6.0,
+        "security_quality": 6.0,
+        "community_ecosystem": 2.53,
+        "recency_maintenance": 6.9
+      },
+      "raw_score": 73.34,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 73.34,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Cognee-powered-dev-context",
+      "html_url": "https://github.com/CyberCodezilla/Cognee-powered-dev-context",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "dev\u00b7context is a full-stack developer context engine that captures your coding sessions, ingests them\u2026",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "Next.js",
+        "React"
+      ],
+      "highlights": [
+        "9 test files",
+        "CI/CD",
+        "Docker",
+        "1 star"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-07-04T22:40:23Z",
+      "effective_source_files": 120,
+      "effective_source_bytes": 562736,
+      "test_files_count": 9,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "backend",
+        "cli",
+        "components",
+        "core",
+        "extension",
+        "frontend",
+        "hooks",
+        "lib",
+        "models",
+        "services",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.84,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 12.75,
+        "cicd_deployment": 7.5,
+        "documentation_quality": 6.0,
+        "security_quality": 6.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 3.21
+      },
+      "raw_score": 67.82,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 67.82,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "ENV-entors",
+      "html_url": "https://github.com/CyberCodezilla/ENV-entors",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "Every route tells a story. Read it before you leave.",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "Next.js",
+        "React"
+      ],
+      "highlights": [
+        "15 test files",
+        "CI/CD",
+        "Updated Oct 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-11T13:34:31Z",
+      "effective_source_files": 115,
+      "effective_source_bytes": 405234,
+      "test_files_count": 15,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "apps",
+        "components",
+        "engine",
+        "hooks",
+        "lambda",
+        "lib",
+        "ml",
+        "packages",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.69,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 4.5,
+        "documentation_quality": 6.0,
+        "security_quality": 5.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 4.32
+      },
+      "raw_score": 64.51,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 64.51,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Manthan",
+      "html_url": "https://github.com/CyberCodezilla/Manthan",
+      "homepage": "https://manthan.quest",
+      "primary_language": null,
+      "domain_label": "FULL-STACK WEB PLATFORM",
+      "summary": "The operations layer for revenue disputes. Settles chargebacks, refund requests, and failed payments in\u2026",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "React",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "2 test files",
+        "Docker",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-05T04:42:23Z",
+      "effective_source_files": 166,
+      "effective_source_bytes": 2299834,
+      "test_files_count": 2,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "agent",
+        "api",
+        "app",
+        "components",
+        "lib",
+        "services",
+        "src",
+        "workers"
+      ],
+      "breakdown": {
+        "architecture_modularity": 20.0,
+        "implementation_depth": 9.5,
+        "testing_infrastructure": 8.17,
+        "cicd_deployment": 5.0,
+        "documentation_quality": 10.5,
+        "security_quality": 5.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.72
+      },
+      "raw_score": 59.89,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 59.89,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "PRO_CAD-python",
+      "html_url": "https://github.com/CyberCodezilla/PRO_CAD-python",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "CAD & 3D ENGINEERING",
+      "summary": "In traditional manufacturing and mechanical engineering, there is a massive friction point between 2D\u2026",
+      "top_stack": [
+        "Python",
+        "NumPy",
+        "OpenCV",
+        "SciPy"
+      ],
+      "highlights": [
+        "15 test files",
+        "CI/CD",
+        "1 star",
+        "Updated Aug 2026"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-08-30T17:30:16Z",
+      "effective_source_files": 43,
+      "effective_source_bytes": 510173,
+      "test_files_count": 15,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "engine",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 14.3,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 2.5,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 4.78
+      },
+      "raw_score": 55.1,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 55.1,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Abhaya",
+      "html_url": "https://github.com/CyberCodezilla/Abhaya",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "MOBILE & SYSTEMS APP",
+      "summary": "ABHAYA \u2014 A women's safety mobile app built with React Native & Expo. Features voice-activation\u2026",
+      "top_stack": [
+        "TypeScript",
+        "Expo",
+        "React",
+        "React Native"
+      ],
+      "highlights": [
+        "1 test file",
+        "1 star",
+        "Updated Apr 2026"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-04-27T13:41:07Z",
+      "effective_source_files": 65,
+      "effective_source_bytes": 288455,
+      "test_files_count": 1,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "app",
+        "backend",
+        "components",
+        "hooks",
+        "services"
+      ],
+      "breakdown": {
+        "architecture_modularity": 17.54,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 6.63,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 8.5,
+        "security_quality": 5.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 1.39
+      },
+      "raw_score": 53.58,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 53.58,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "privacyshield",
+      "html_url": "https://github.com/CyberCodezilla/privacyshield",
+      "homepage": "https://privacyshield-flax.vercel.app",
+      "primary_language": "JavaScript",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "1. Download \u2014 Click the \"Download .zip\" button on the PrivacyShield dashboard. 2. Extract \u2014 Right-click\u2026",
+      "top_stack": [
+        "JavaScript",
+        "Python",
+        "TypeScript",
+        "React"
+      ],
+      "highlights": [
+        "1 star",
+        "Updated Nov 2026"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-27T12:11:45Z",
+      "effective_source_files": 83,
+      "effective_source_bytes": 939856,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api",
+        "apps",
+        "components",
+        "engine",
+        "extension",
+        "models",
+        "routes",
+        "services",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 20.0,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 6.0,
+        "security_quality": 6.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 6.55
+      },
+      "raw_score": 53.07,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 53.07,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "Zero-Touch",
+      "html_url": "https://github.com/CyberCodezilla/Zero-Touch",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "AI, ML & COMPUTER VISION",
+      "summary": "A free, zero-account Windows accessibility tool unifying head tracking, calibrated facial gestures, and\u2026",
+      "top_stack": [
+        "Python",
+        "MediaPipe",
+        "NumPy",
+        "ONNX Runtime"
+      ],
+      "highlights": [
+        "26 test files",
+        "Updated Dec 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-14T12:43:55Z",
+      "effective_source_files": 58,
+      "effective_source_bytes": 654952,
+      "test_files_count": 26,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 11.41,
+        "implementation_depth": 9.9,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 8.0,
+        "security_quality": 2.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 6.38
+      },
+      "raw_score": 51.69,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 51.69,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "Mitra-Skill",
+      "html_url": "https://github.com/CyberCodezilla/Mitra-Skill",
+      "homepage": "https://mitra-skill.vercel.app",
+      "primary_language": "TypeScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Smart India Hackathon (SIH) 2026 Problem Statement ID: 26241 Organization: Ministry of Skill\u2026",
+      "top_stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "highlights": [
+        "2 test files",
+        "Updated Oct 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-04T14:24:20Z",
+      "effective_source_files": 115,
+      "effective_source_bytes": 924807,
+      "test_files_count": 2,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "components",
+        "hooks",
+        "lib",
+        "routes",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 16.0,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 8.17,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 5.23,
+        "security_quality": 4.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 4.06
+      },
+      "raw_score": 50.46,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 50.46,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "vcet.edu.in",
+      "html_url": "https://github.com/CyberCodezilla/vcet.edu.in",
+      "homepage": "https://vcet-edu-in.vercel.app",
+      "primary_language": "TypeScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Vidyavardhini's college of engineering and technology website made by Sahil :)",
+      "top_stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "highlights": [
+        "1 star",
+        "Updated Apr 2026"
+      ],
+      "stars": 1,
+      "forks": 7,
+      "pushed_at": "2026-04-27T13:06:52Z",
+      "effective_source_files": 519,
+      "effective_source_bytes": 4378667,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api",
+        "components",
+        "hooks",
+        "services",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 16.0,
+        "implementation_depth": 9.9,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 10.5,
+        "security_quality": 3.0,
+        "community_ecosystem": 4.85,
+        "recency_maintenance": 3.39
+      },
+      "raw_score": 49.64,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 49.64,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "Lets_Apply",
+      "html_url": "https://github.com/CyberCodezilla/Lets_Apply",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Automatic Internshala Internship searching and auto applying Agent",
+      "top_stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "Git"
+      ],
+      "highlights": [
+        "Updated Sep 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-09-17T08:44:08Z",
+      "effective_source_files": 28,
+      "effective_source_bytes": 219049,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "components",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 13.92,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 7.92,
+        "security_quality": 2.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 4.75
+      },
+      "raw_score": 37.39,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 37.39,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "RRR-Resume-Ranker-Recruiter-Frontend",
+      "html_url": "https://github.com/CyberCodezilla/RRR-Resume-Ranker-Recruiter-Frontend",
+      "homepage": "https://rrr-resume-ranker-recruiter-fronten.vercel.app",
+      "primary_language": "JavaScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Vite + React recruiter dashboard for uploading a job description and candidate dataset, calling the\u2026",
+      "top_stack": [
+        "JavaScript",
+        "Python",
+        "React",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-08T19:40:00Z",
+      "effective_source_files": 23,
+      "effective_source_bytes": 199920,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api",
+        "components",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 15.38,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 2.74
+      },
+      "raw_score": 35.92,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 35.92,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "auto_filler",
+      "html_url": "https://github.com/CyberCodezilla/auto_filler",
+      "homepage": null,
+      "primary_language": "JavaScript",
+      "domain_label": "JAVASCRIPT ENGINEERING",
+      "summary": "FormFlow is a zero-hallucination Chrome Extension (Manifest V3) that parses raw, unformatted multiline\u2026",
+      "top_stack": [
+        "JavaScript",
+        "GitHub Actions",
+        "Git"
+      ],
+      "highlights": [
+        "1 test file",
+        "CI/CD",
+        "Updated Oct 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-31T17:26:54Z",
+      "effective_source_files": 14,
+      "effective_source_bytes": 240508,
+      "test_files_count": 1,
+      "workflow_files_count": 1,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 8.69,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 2.63,
+        "cicd_deployment": 2.5,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 5.31
+      },
+      "raw_score": 34.93,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 34.93,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "sahil_rane_portfolio",
+      "html_url": "https://github.com/CyberCodezilla/sahil_rane_portfolio",
+      "homepage": "https://sahil-rane-portfolio.vercel.app",
+      "primary_language": "CSS",
+      "domain_label": "WEB APPLICATION",
+      "summary": "This repository contains a simple static portfolio site (index.html, styles.css, script.js) ready to\u2026",
+      "top_stack": [
+        "CSS",
+        "Redis",
+        "Vercel",
+        "Git"
+      ],
+      "highlights": [
+        "Updated Sep 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-09-19T13:31:58Z",
+      "effective_source_files": 13,
+      "effective_source_bytes": 178490,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api"
+      ],
+      "breakdown": {
+        "architecture_modularity": 9.89,
+        "implementation_depth": 8.4,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 5.4,
+        "security_quality": 2.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 5.1
+      },
+      "raw_score": 32.79,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 32.79,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "MovieTicketBookingSystem",
+      "html_url": "https://github.com/CyberCodezilla/MovieTicketBookingSystem",
+      "homepage": null,
+      "primary_language": "PHP",
+      "domain_label": "PHP ENGINEERING",
+      "summary": "1. What This Project Does 2. Project Structure 4. Setup Guide \u2014 Step by Step 6. Database Schema & ERD\u2026",
+      "top_stack": [
+        "PHP",
+        "Git"
+      ],
+      "highlights": [
+        "2 test files",
+        "Updated Apr 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-04-28T21:30:17Z",
+      "effective_source_files": 28,
+      "effective_source_bytes": 177321,
+      "test_files_count": 2,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api"
+      ],
+      "breakdown": {
+        "architecture_modularity": 10.82,
+        "implementation_depth": 7.7,
+        "testing_infrastructure": 4.17,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.43
+      },
+      "raw_score": 31.12,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 31.12,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "RRR-Resume-Ranker-Recruiter-Backend",
+      "html_url": "https://github.com/CyberCodezilla/RRR-Resume-Ranker-Recruiter-Backend",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "Offline Python ranking engine for the Hack2Skill Intelligent Candidate Discovery challenge. It scores\u2026",
+      "top_stack": [
+        "Python",
+        "FastAPI",
+        "NumPy",
+        "Pandas"
+      ],
+      "highlights": [
+        "Docker",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-07T08:22:12Z",
+      "effective_source_files": 8,
+      "effective_source_bytes": 27574,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "app"
+      ],
+      "breakdown": {
+        "architecture_modularity": 8.05,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 1.5,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 2.52
+      },
+      "raw_score": 30.07,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 30.07,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "shikshasetu01",
+      "html_url": "https://github.com/CyberCodezilla/shikshasetu01",
+      "homepage": "https://shikshasetu01.vercel.app",
+      "primary_language": "JavaScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Public software repository on GitHub.",
+      "top_stack": [
+        "JavaScript",
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "highlights": [
+        "Updated Jan 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-01-22T13:30:24Z",
+      "effective_source_files": 53,
+      "effective_source_bytes": 640625,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "components",
+        "frontend",
+        "hooks",
+        "services",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 15.9,
+        "implementation_depth": 7.7,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 0.47,
+        "security_quality": 0.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 0.82
+      },
+      "raw_score": 26.89,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 26.89,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "mdm_experiments",
+      "html_url": "https://github.com/CyberCodezilla/mdm_experiments",
+      "homepage": null,
+      "primary_language": "PHP",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Public software repository on GitHub.",
+      "top_stack": [
+        "PHP",
+        "React",
+        "Vite",
+        "ESLint"
+      ],
+      "highlights": [
+        "Updated Apr 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-04-20T18:19:02Z",
+      "effective_source_files": 35,
+      "effective_source_bytes": 51763,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 10.27,
+        "implementation_depth": 9.9,
+        "testing_infrastructure": 2.0,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 0.49,
+        "security_quality": 2.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.41
+      },
+      "raw_score": 26.07,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 26.07,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    }
+  ],
+  "all_evaluated": [
+    {
+      "name": "Telemetry_Health_SIGNOZ",
+      "html_url": "https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ",
+      "homepage": "http://13.60.189.115:5173/",
+      "primary_language": "Go",
+      "domain_label": "OBSERVABILITY & SYSTEMS",
+      "summary": "SIGNOZ POWERED DASHBOARD :",
+      "top_stack": [
+        "Go",
+        "Python",
+        "TypeScript",
+        "React"
+      ],
+      "highlights": [
+        "18 test files",
+        "CI/CD",
+        "Docker/IaC",
+        "2 stars"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "pushed_at": "2026-07-26T12:43:00Z",
+      "effective_source_files": 86,
+      "effective_source_bytes": 489236,
+      "test_files_count": 18,
+      "workflow_files_count": 3,
+      "architecture_dirs": [
+        "api",
+        "cmd",
+        "components",
+        "connector",
+        "control-plane",
+        "engine",
+        "internal",
+        "models",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.78,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 10.0,
+        "cicd_deployment": 13.0,
+        "documentation_quality": 12.0,
+        "security_quality": 4.5,
+        "community_ecosystem": 2.42,
+        "recency_maintenance": 3.42
+      },
+      "raw_score": 76.12,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 76.12,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Rescue-Link",
+      "html_url": "https://github.com/CyberCodezilla/Rescue-Link",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "FULL-STACK WEB PLATFORM",
+      "summary": "\ud83c\udd98 Life-saving infrastructure for disasters, floods, earthquakes & network blackouts \ud83c\udfc6 Built on AWS \u2014\u2026",
+      "top_stack": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "28 test files",
+        "CI/CD",
+        "Updated Dec 2026"
+      ],
+      "stars": 0,
+      "forks": 1,
+      "pushed_at": "2026-12-11T02:54:00Z",
+      "effective_source_files": 155,
+      "effective_source_bytes": 665074,
+      "test_files_count": 28,
+      "workflow_files_count": 2,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "apps",
+        "components",
+        "hooks",
+        "lambda",
+        "lib",
+        "packages",
+        "routes",
+        "services",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.91,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 7.0,
+        "documentation_quality": 6.0,
+        "security_quality": 6.0,
+        "community_ecosystem": 2.53,
+        "recency_maintenance": 6.9
+      },
+      "raw_score": 73.34,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 73.34,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Cognee-powered-dev-context",
+      "html_url": "https://github.com/CyberCodezilla/Cognee-powered-dev-context",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "dev\u00b7context is a full-stack developer context engine that captures your coding sessions, ingests them\u2026",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "Next.js",
+        "React"
+      ],
+      "highlights": [
+        "9 test files",
+        "CI/CD",
+        "Docker",
+        "1 star"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-07-04T22:40:23Z",
+      "effective_source_files": 120,
+      "effective_source_bytes": 562736,
+      "test_files_count": 9,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "backend",
+        "cli",
+        "components",
+        "core",
+        "extension",
+        "frontend",
+        "hooks",
+        "lib",
+        "models",
+        "services",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.84,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 12.75,
+        "cicd_deployment": 7.5,
+        "documentation_quality": 6.0,
+        "security_quality": 6.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 3.21
+      },
+      "raw_score": 67.82,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 67.82,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "ENV-entors",
+      "html_url": "https://github.com/CyberCodezilla/ENV-entors",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "Every route tells a story. Read it before you leave.",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "Next.js",
+        "React"
+      ],
+      "highlights": [
+        "15 test files",
+        "CI/CD",
+        "Updated Oct 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-11T13:34:31Z",
+      "effective_source_files": 115,
+      "effective_source_bytes": 405234,
+      "test_files_count": 15,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "api",
+        "app",
+        "apps",
+        "components",
+        "engine",
+        "hooks",
+        "lambda",
+        "lib",
+        "ml",
+        "packages",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 19.69,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 4.5,
+        "documentation_quality": 6.0,
+        "security_quality": 5.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 4.32
+      },
+      "raw_score": 64.51,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 64.51,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Manthan",
+      "html_url": "https://github.com/CyberCodezilla/Manthan",
+      "homepage": "https://manthan.quest",
+      "primary_language": null,
+      "domain_label": "FULL-STACK WEB PLATFORM",
+      "summary": "The operations layer for revenue disputes. Settles chargebacks, refund requests, and failed payments in\u2026",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "React",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "2 test files",
+        "Docker",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-05T04:42:23Z",
+      "effective_source_files": 166,
+      "effective_source_bytes": 2299834,
+      "test_files_count": 2,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "agent",
+        "api",
+        "app",
+        "components",
+        "lib",
+        "services",
+        "src",
+        "workers"
+      ],
+      "breakdown": {
+        "architecture_modularity": 20.0,
+        "implementation_depth": 9.5,
+        "testing_infrastructure": 8.17,
+        "cicd_deployment": 5.0,
+        "documentation_quality": 10.5,
+        "security_quality": 5.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.72
+      },
+      "raw_score": 59.89,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 59.89,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "PRO_CAD-python",
+      "html_url": "https://github.com/CyberCodezilla/PRO_CAD-python",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "CAD & 3D ENGINEERING",
+      "summary": "In traditional manufacturing and mechanical engineering, there is a massive friction point between 2D\u2026",
+      "top_stack": [
+        "Python",
+        "NumPy",
+        "OpenCV",
+        "SciPy"
+      ],
+      "highlights": [
+        "15 test files",
+        "CI/CD",
+        "1 star",
+        "Updated Aug 2026"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-08-30T17:30:16Z",
+      "effective_source_files": 43,
+      "effective_source_bytes": 510173,
+      "test_files_count": 15,
+      "workflow_files_count": 1,
+      "architecture_dirs": [
+        "engine",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 14.3,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 2.5,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 4.78
+      },
+      "raw_score": 55.1,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 55.1,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true
+    },
+    {
+      "name": "Abhaya",
+      "html_url": "https://github.com/CyberCodezilla/Abhaya",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "MOBILE & SYSTEMS APP",
+      "summary": "ABHAYA \u2014 A women's safety mobile app built with React Native & Expo. Features voice-activation\u2026",
+      "top_stack": [
+        "TypeScript",
+        "Expo",
+        "React",
+        "React Native"
+      ],
+      "highlights": [
+        "1 test file",
+        "1 star",
+        "Updated Apr 2026"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-04-27T13:41:07Z",
+      "effective_source_files": 65,
+      "effective_source_bytes": 288455,
+      "test_files_count": 1,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "app",
+        "backend",
+        "components",
+        "hooks",
+        "services"
+      ],
+      "breakdown": {
+        "architecture_modularity": 17.54,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 6.63,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 8.5,
+        "security_quality": 5.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 1.39
+      },
+      "raw_score": 53.58,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 53.58,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "privacyshield",
+      "html_url": "https://github.com/CyberCodezilla/privacyshield",
+      "homepage": "https://privacyshield-flax.vercel.app",
+      "primary_language": "JavaScript",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "1. Download \u2014 Click the \"Download .zip\" button on the PrivacyShield dashboard. 2. Extract \u2014 Right-click\u2026",
+      "top_stack": [
+        "JavaScript",
+        "Python",
+        "TypeScript",
+        "React"
+      ],
+      "highlights": [
+        "1 star",
+        "Updated Nov 2026"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-11-27T12:11:45Z",
+      "effective_source_files": 83,
+      "effective_source_bytes": 939856,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api",
+        "apps",
+        "components",
+        "engine",
+        "extension",
+        "models",
+        "routes",
+        "services",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 20.0,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 6.0,
+        "security_quality": 6.0,
+        "community_ecosystem": 1.52,
+        "recency_maintenance": 6.55
+      },
+      "raw_score": 53.07,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 53.07,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "Zero-Touch",
+      "html_url": "https://github.com/CyberCodezilla/Zero-Touch",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "AI, ML & COMPUTER VISION",
+      "summary": "A free, zero-account Windows accessibility tool unifying head tracking, calibrated facial gestures, and\u2026",
+      "top_stack": [
+        "Python",
+        "MediaPipe",
+        "NumPy",
+        "ONNX Runtime"
+      ],
+      "highlights": [
+        "26 test files",
+        "Updated Dec 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-14T12:43:55Z",
+      "effective_source_files": 58,
+      "effective_source_bytes": 654952,
+      "test_files_count": 26,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 11.41,
+        "implementation_depth": 9.9,
+        "testing_infrastructure": 14.0,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 8.0,
+        "security_quality": 2.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 6.38
+      },
+      "raw_score": 51.69,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 51.69,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "Mitra-Skill",
+      "html_url": "https://github.com/CyberCodezilla/Mitra-Skill",
+      "homepage": "https://mitra-skill.vercel.app",
+      "primary_language": "TypeScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Smart India Hackathon (SIH) 2026 Problem Statement ID: 26241 Organization: Ministry of Skill\u2026",
+      "top_stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "highlights": [
+        "2 test files",
+        "Updated Oct 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-04T14:24:20Z",
+      "effective_source_files": 115,
+      "effective_source_bytes": 924807,
+      "test_files_count": 2,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "components",
+        "hooks",
+        "lib",
+        "routes",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 16.0,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 8.17,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 5.23,
+        "security_quality": 4.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 4.06
+      },
+      "raw_score": 50.46,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 50.46,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "vcet.edu.in",
+      "html_url": "https://github.com/CyberCodezilla/vcet.edu.in",
+      "homepage": "https://vcet-edu-in.vercel.app",
+      "primary_language": "TypeScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Vidyavardhini's college of engineering and technology website made by Sahil :)",
+      "top_stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "highlights": [
+        "1 star",
+        "Updated Apr 2026"
+      ],
+      "stars": 1,
+      "forks": 7,
+      "pushed_at": "2026-04-27T13:06:52Z",
+      "effective_source_files": 519,
+      "effective_source_bytes": 4378667,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api",
+        "components",
+        "hooks",
+        "services",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 16.0,
+        "implementation_depth": 9.9,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 10.5,
+        "security_quality": 3.0,
+        "community_ecosystem": 4.85,
+        "recency_maintenance": 3.39
+      },
+      "raw_score": 49.64,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 49.64,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "Lets_Apply",
+      "html_url": "https://github.com/CyberCodezilla/Lets_Apply",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Automatic Internshala Internship searching and auto applying Agent",
+      "top_stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "Git"
+      ],
+      "highlights": [
+        "Updated Sep 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-09-17T08:44:08Z",
+      "effective_source_files": 28,
+      "effective_source_bytes": 219049,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "components",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 13.92,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 7.92,
+        "security_quality": 2.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 4.75
+      },
+      "raw_score": 37.39,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 37.39,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "RRR-Resume-Ranker-Recruiter-Frontend",
+      "html_url": "https://github.com/CyberCodezilla/RRR-Resume-Ranker-Recruiter-Frontend",
+      "homepage": "https://rrr-resume-ranker-recruiter-fronten.vercel.app",
+      "primary_language": "JavaScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Vite + React recruiter dashboard for uploading a job description and candidate dataset, calling the\u2026",
+      "top_stack": [
+        "JavaScript",
+        "Python",
+        "React",
+        "Tailwind CSS"
+      ],
+      "highlights": [
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-08T19:40:00Z",
+      "effective_source_files": 23,
+      "effective_source_bytes": 199920,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api",
+        "components",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 15.38,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 2.74
+      },
+      "raw_score": 35.92,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 35.92,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "auto_filler",
+      "html_url": "https://github.com/CyberCodezilla/auto_filler",
+      "homepage": null,
+      "primary_language": "JavaScript",
+      "domain_label": "JAVASCRIPT ENGINEERING",
+      "summary": "FormFlow is a zero-hallucination Chrome Extension (Manifest V3) that parses raw, unformatted multiline\u2026",
+      "top_stack": [
+        "JavaScript",
+        "GitHub Actions",
+        "Git"
+      ],
+      "highlights": [
+        "1 test file",
+        "CI/CD",
+        "Updated Oct 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-31T17:26:54Z",
+      "effective_source_files": 14,
+      "effective_source_bytes": 240508,
+      "test_files_count": 1,
+      "workflow_files_count": 1,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 8.69,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 2.63,
+        "cicd_deployment": 2.5,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 5.31
+      },
+      "raw_score": 34.93,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 34.93,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "sahil_rane_portfolio",
+      "html_url": "https://github.com/CyberCodezilla/sahil_rane_portfolio",
+      "homepage": "https://sahil-rane-portfolio.vercel.app",
+      "primary_language": "CSS",
+      "domain_label": "WEB APPLICATION",
+      "summary": "This repository contains a simple static portfolio site (index.html, styles.css, script.js) ready to\u2026",
+      "top_stack": [
+        "CSS",
+        "Redis",
+        "Vercel",
+        "Git"
+      ],
+      "highlights": [
+        "Updated Sep 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-09-19T13:31:58Z",
+      "effective_source_files": 13,
+      "effective_source_bytes": 178490,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api"
+      ],
+      "breakdown": {
+        "architecture_modularity": 9.89,
+        "implementation_depth": 8.4,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 5.4,
+        "security_quality": 2.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 5.1
+      },
+      "raw_score": 32.79,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 32.79,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "MovieTicketBookingSystem",
+      "html_url": "https://github.com/CyberCodezilla/MovieTicketBookingSystem",
+      "homepage": null,
+      "primary_language": "PHP",
+      "domain_label": "PHP ENGINEERING",
+      "summary": "1. What This Project Does 2. Project Structure 4. Setup Guide \u2014 Step by Step 6. Database Schema & ERD\u2026",
+      "top_stack": [
+        "PHP",
+        "Git"
+      ],
+      "highlights": [
+        "2 test files",
+        "Updated Apr 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-04-28T21:30:17Z",
+      "effective_source_files": 28,
+      "effective_source_bytes": 177321,
+      "test_files_count": 2,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "api"
+      ],
+      "breakdown": {
+        "architecture_modularity": 10.82,
+        "implementation_depth": 7.7,
+        "testing_infrastructure": 4.17,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.43
+      },
+      "raw_score": 31.12,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 31.12,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "RRR-Resume-Ranker-Recruiter-Backend",
+      "html_url": "https://github.com/CyberCodezilla/RRR-Resume-Ranker-Recruiter-Backend",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "AI & FULL-STACK SYSTEM",
+      "summary": "Offline Python ranking engine for the Hack2Skill Intelligent Candidate Discovery challenge. It scores\u2026",
+      "top_stack": [
+        "Python",
+        "FastAPI",
+        "NumPy",
+        "Pandas"
+      ],
+      "highlights": [
+        "Docker",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-07T08:22:12Z",
+      "effective_source_files": 8,
+      "effective_source_bytes": 27574,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "app"
+      ],
+      "breakdown": {
+        "architecture_modularity": 8.05,
+        "implementation_depth": 11.0,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 1.5,
+        "documentation_quality": 6.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 2.52
+      },
+      "raw_score": 30.07,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 30.07,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "shikshasetu01",
+      "html_url": "https://github.com/CyberCodezilla/shikshasetu01",
+      "homepage": "https://shikshasetu01.vercel.app",
+      "primary_language": "JavaScript",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Public software repository on GitHub.",
+      "top_stack": [
+        "JavaScript",
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "highlights": [
+        "Updated Jan 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-01-22T13:30:24Z",
+      "effective_source_files": 53,
+      "effective_source_bytes": 640625,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "components",
+        "frontend",
+        "hooks",
+        "services",
+        "src",
+        "utils"
+      ],
+      "breakdown": {
+        "architecture_modularity": 15.9,
+        "implementation_depth": 7.7,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.0,
+        "documentation_quality": 0.47,
+        "security_quality": 0.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 0.82
+      },
+      "raw_score": 26.89,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 26.89,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "mdm_experiments",
+      "html_url": "https://github.com/CyberCodezilla/mdm_experiments",
+      "homepage": null,
+      "primary_language": "PHP",
+      "domain_label": "WEB APPLICATION",
+      "summary": "Public software repository on GitHub.",
+      "top_stack": [
+        "PHP",
+        "React",
+        "Vite",
+        "ESLint"
+      ],
+      "highlights": [
+        "Updated Apr 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-04-20T18:19:02Z",
+      "effective_source_files": 35,
+      "effective_source_bytes": 51763,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 10.27,
+        "implementation_depth": 9.9,
+        "testing_infrastructure": 2.0,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 0.49,
+        "security_quality": 2.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.41
+      },
+      "raw_score": 26.07,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 26.07,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": false
+    },
+    {
+      "name": "trace-doctor",
+      "html_url": "https://github.com/CyberCodezilla/trace-doctor",
+      "homepage": null,
+      "primary_language": "TypeScript",
+      "domain_label": "TYPESCRIPT ENGINEERING",
+      "summary": "Autonomous AI agent workflows (Claude Code, Cursor, LangChain) fail silently: - Local inference daemons\u2026",
+      "top_stack": [
+        "Python",
+        "TypeScript",
+        "Git"
+      ],
+      "highlights": [
+        "Updated Sep 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-09-05T19:31:59Z",
+      "effective_source_files": 12,
+      "effective_source_bytes": 21869,
+      "test_files_count": 0,
+      "workflow_files_count": 0,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 7.3,
+        "implementation_depth": 5.75,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 8.0,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 3.32
+      },
+      "raw_score": 25.37,
+      "penalty_multiplier": 0.85,
+      "penalty_notes": [
+        "single_snapshot_history"
+      ],
+      "final_score": 21.56,
+      "qualified": false,
+      "disqualification_reason": "below_qualification_threshold",
+      "selected": false
+    },
+    {
+      "name": "devops-mini-project",
+      "html_url": "https://github.com/CyberCodezilla/devops-mini-project",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "BACKEND & API SERVICE",
+      "summary": "End-to-end DevOps pipeline mini-project using Flask, Pytest, Docker, and GitHub Actions.",
+      "top_stack": [
+        "Python",
+        "Flask",
+        "Docker",
+        "GitHub Actions"
+      ],
+      "highlights": [
+        "1 test file",
+        "CI/CD",
+        "Docker",
+        "Updated Oct 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-10-15T19:59:10Z",
+      "effective_source_files": 1,
+      "effective_source_bytes": 1360,
+      "test_files_count": 1,
+      "workflow_files_count": 1,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 1.97,
+        "implementation_depth": 9.05,
+        "testing_infrastructure": 6.63,
+        "cicd_deployment": 4.0,
+        "documentation_quality": 6.59,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 3.6
+      },
+      "raw_score": 32.84,
+      "penalty_multiplier": 0.65,
+      "penalty_notes": [
+        "minimal_flat_structure"
+      ],
+      "final_score": 21.35,
+      "qualified": false,
+      "disqualification_reason": "insufficient_source_code",
+      "selected": false
+    },
+    {
+      "name": "LeetCode_Submissions",
+      "html_url": "https://github.com/CyberCodezilla/LeetCode_Submissions",
+      "homepage": null,
+      "primary_language": "Java",
+      "domain_label": "JAVA ENGINEERING",
+      "summary": "Public software repository on GitHub.",
+      "top_stack": [
+        "Java",
+        "GitHub Actions"
+      ],
+      "highlights": [
+        "CI/CD",
+        "Updated Jul 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-07-25T09:46:19Z",
+      "effective_source_files": 6,
+      "effective_source_bytes": 3694,
+      "test_files_count": 0,
+      "workflow_files_count": 1,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 5.16,
+        "implementation_depth": 5.75,
+        "testing_infrastructure": 0.0,
+        "cicd_deployment": 2.5,
+        "documentation_quality": 0.51,
+        "security_quality": 0.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 3.81
+      },
+      "raw_score": 17.73,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 17.73,
+      "qualified": false,
+      "disqualification_reason": "below_qualification_threshold",
+      "selected": false
+    },
+    {
+      "name": "Sea-Level-Predictor",
+      "html_url": "https://github.com/CyberCodezilla/Sea-Level-Predictor",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "AI, ML & COMPUTER VISION",
+      "summary": "An industry-grade, data-driven analysis and prediction of global average sea level change since 1880\u2026",
+      "top_stack": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "SciPy"
+      ],
+      "highlights": [
+        "1 test file",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-15T22:07:35Z",
+      "effective_source_files": 2,
+      "effective_source_bytes": 1959,
+      "test_files_count": 1,
+      "workflow_files_count": 0,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 3.01,
+        "implementation_depth": 6.85,
+        "testing_infrastructure": 2.63,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 5.88,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.83
+      },
+      "raw_score": 21.2,
+      "penalty_multiplier": 0.65,
+      "penalty_notes": [
+        "minimal_flat_structure"
+      ],
+      "final_score": 13.78,
+      "qualified": false,
+      "disqualification_reason": "below_qualification_threshold",
+      "selected": false
+    },
+    {
+      "name": "Mean-Varience-standard-deviation",
+      "html_url": "https://github.com/CyberCodezilla/Mean-Varience-standard-deviation",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "PYTHON ENGINEERING",
+      "summary": "This is a project that uses Numpy to output the mean, variance, standard deviation, max, min, and sum\u2026",
+      "top_stack": [
+        "Python",
+        "Git"
+      ],
+      "highlights": [
+        "1 test file",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-15T21:09:06Z",
+      "effective_source_files": 2,
+      "effective_source_bytes": 987,
+      "test_files_count": 1,
+      "workflow_files_count": 0,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 2.83,
+        "implementation_depth": 5.75,
+        "testing_infrastructure": 2.63,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 3.06,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.82
+      },
+      "raw_score": 17.09,
+      "penalty_multiplier": 0.65,
+      "penalty_notes": [
+        "minimal_flat_structure"
+      ],
+      "final_score": 11.11,
+      "qualified": false,
+      "disqualification_reason": "below_qualification_threshold",
+      "selected": false
+    },
+    {
+      "name": "Demographic-Data-Analyzer",
+      "html_url": "https://github.com/CyberCodezilla/Demographic-Data-Analyzer",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "AI, ML & COMPUTER VISION",
+      "summary": "This is the boilerplate for the Demographic Data Analyzer project. Instructions for building your\u2026",
+      "top_stack": [
+        "Python",
+        "Pandas",
+        "Git",
+        "VS Code"
+      ],
+      "highlights": [
+        "1 test file",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-15T21:23:45Z",
+      "effective_source_files": 2,
+      "effective_source_bytes": 3928,
+      "test_files_count": 1,
+      "workflow_files_count": 0,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 3.24,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 2.63,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 1.34,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.82
+      },
+      "raw_score": 18.83,
+      "penalty_multiplier": 0.45,
+      "penalty_notes": [
+        "tutorial_or_exercise_signals"
+      ],
+      "final_score": 8.47,
+      "qualified": false,
+      "disqualification_reason": "below_qualification_threshold",
+      "selected": false
+    },
+    {
+      "name": "Page-View-Time-Series-Visualizer",
+      "html_url": "https://github.com/CyberCodezilla/Page-View-Time-Series-Visualizer",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "AI, ML & COMPUTER VISION",
+      "summary": "This is the boilerplate for the Page View Time Series Visualizer project. Instructions for building\u2026",
+      "top_stack": [
+        "Python",
+        "Pandas",
+        "Git",
+        "VS Code"
+      ],
+      "highlights": [
+        "1 test file",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-15T21:59:50Z",
+      "effective_source_files": 2,
+      "effective_source_bytes": 3100,
+      "test_files_count": 1,
+      "workflow_files_count": 0,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 3.15,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 2.63,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 1.39,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.83
+      },
+      "raw_score": 18.8,
+      "penalty_multiplier": 0.45,
+      "penalty_notes": [
+        "tutorial_or_exercise_signals"
+      ],
+      "final_score": 8.46,
+      "qualified": false,
+      "disqualification_reason": "below_qualification_threshold",
+      "selected": false
+    },
+    {
+      "name": "Medical-Data-Visualizer",
+      "html_url": "https://github.com/CyberCodezilla/Medical-Data-Visualizer",
+      "homepage": null,
+      "primary_language": "Python",
+      "domain_label": "AI, ML & COMPUTER VISION",
+      "summary": "This is the boilerplate for the Medical Data Visualizer project. Instructions for building your project\u2026",
+      "top_stack": [
+        "Python",
+        "Pandas",
+        "Git",
+        "VS Code"
+      ],
+      "highlights": [
+        "1 test file",
+        "Updated Jun 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-06-15T21:51:08Z",
+      "effective_source_files": 2,
+      "effective_source_bytes": 1766,
+      "test_files_count": 1,
+      "workflow_files_count": 0,
+      "architecture_dirs": [],
+      "breakdown": {
+        "architecture_modularity": 2.98,
+        "implementation_depth": 8.8,
+        "testing_infrastructure": 2.63,
+        "cicd_deployment": 0.0,
+        "documentation_quality": 1.33,
+        "security_quality": 1.0,
+        "community_ecosystem": 0.0,
+        "recency_maintenance": 1.83
+      },
+      "raw_score": 18.57,
+      "penalty_multiplier": 0.45,
+      "penalty_notes": [
+        "tutorial_or_exercise_signals"
+      ],
+      "final_score": 8.36,
+      "qualified": false,
+      "disqualification_reason": "below_qualification_threshold",
+      "selected": false
+    }
+  ],
+  "excluded": [
+    {
+      "name": "cognee",
+      "html_url": "https://github.com/CyberCodezilla/cognee",
+      "reason": "ordinary_fork",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "cognee-integrations",
+      "html_url": "https://github.com/CyberCodezilla/cognee-integrations",
+      "reason": "ordinary_fork",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "CyberCodezilla",
+      "html_url": "https://github.com/CyberCodezilla/CyberCodezilla",
+      "reason": "profile_repository",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Demographic-Data-Analyzer",
+      "html_url": "https://github.com/CyberCodezilla/Demographic-Data-Analyzer",
+      "reason": "below_qualification_threshold",
+      "score": 8.47,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "devops-mini-project",
+      "html_url": "https://github.com/CyberCodezilla/devops-mini-project",
+      "reason": "insufficient_source_code",
+      "score": 21.35,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "git-practical-ex2",
+      "html_url": "https://github.com/CyberCodezilla/git-practical-ex2",
+      "reason": "empty_repository",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "LeetCode_Submissions",
+      "html_url": "https://github.com/CyberCodezilla/LeetCode_Submissions",
+      "reason": "below_qualification_threshold",
+      "score": 17.73,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Mean-Varience-standard-deviation",
+      "html_url": "https://github.com/CyberCodezilla/Mean-Varience-standard-deviation",
+      "reason": "below_qualification_threshold",
+      "score": 11.11,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Medical-Data-Visualizer",
+      "html_url": "https://github.com/CyberCodezilla/Medical-Data-Visualizer",
+      "reason": "below_qualification_threshold",
+      "score": 8.36,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Page-View-Time-Series-Visualizer",
+      "html_url": "https://github.com/CyberCodezilla/Page-View-Time-Series-Visualizer",
+      "reason": "below_qualification_threshold",
+      "score": 8.46,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "research-graph",
+      "html_url": "https://github.com/CyberCodezilla/research-graph",
+      "reason": "ordinary_fork",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Sea-Level-Predictor",
+      "html_url": "https://github.com/CyberCodezilla/Sea-Level-Predictor",
+      "reason": "below_qualification_threshold",
+      "score": 13.78,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "Shiksha-Setu_Trial",
+      "html_url": "https://github.com/CyberCodezilla/Shiksha-Setu_Trial",
+      "reason": "empty_repository",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "SynapseFeed",
+      "html_url": "https://github.com/CyberCodezilla/SynapseFeed",
+      "reason": "empty_repository",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "trace-doctor",
+      "html_url": "https://github.com/CyberCodezilla/trace-doctor",
+      "reason": "below_qualification_threshold",
+      "score": 21.56,
+      "stars": 0,
+      "forks": 0
+    }
+  ]
+}

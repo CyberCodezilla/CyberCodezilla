@@ -1,119 +1,46 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:7aa2f7&height=200&section=header&text=Sahil%20S.%20Rane&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-stack%20engineer%20in%20Mumbai%2C%20building%20with%20React%20and%20Next.js&descAlignY=62&descSize=16" width="100%"/>
+  <img src="./assets/hero.svg" width="100%" alt="Sahil S. Rane — engineering student and full-stack developer in Mumbai" />
+  <p>
+    <a href="https://sahil-rane-portfolio.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/sahil-rane-6a539132b/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+    <a href="mailto:sahil.s.rane13012007@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+    <a href="https://www.instagram.com/itz_.sahil_13"><b>Instagram</b></a>
+  </p>
 </div>
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=18&pause=1800&color=A9B1D6&center=true&vCenter=true&width=700&lines=Shipping+SIH+and+campus-scale+projects;Exploring+a+2D-to-3D+pipeline+for+engineering+drawings;Usually+coding+well+past+midnight" alt="Typing SVG"/>
-</div>
+## A little about me
 
-<br/>
+I'm an engineering student in Mumbai who enjoys building full-stack systems, developer tooling, and engineering software. From hackathon prototypes to production-minded multi-service platforms, I like turning complex problems into software that people can actually run and verify.
 
-<div align="center">
-<img src="https://img.shields.io/github/followers/CyberCodezilla?label=Followers&style=for-the-badge&logo=github&color=7aa2f7&labelColor=1a1b26"/>
-<img src="https://komarev.com/ghpvc/?username=CyberCodezilla&label=Profile+Views&style=for-the-badge&color=9ece6a&labelColor=1a1b26"/>
-<img src="https://img.shields.io/badge/Based%20in-Mumbai%2C%20India-e0af68?style=for-the-badge&labelColor=1a1b26"/>
-</div>
+**Currently exploring:** reconstructing 3D B-Rep models from 2D orthographic engineering drawings — combining computer vision, constraint solving, and CAD geometry into a single spatial pipeline.
 
-<br/>
+## Selected work
 
-## About
+<!-- AUTONOMOUS-PROJECTS:START -->
+<a href="https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ"><img src="./assets/project-1.svg" width="100%" alt="Telemetry_Health_SIGNOZ — SIGNOZ POWERED DASHBOARD :" /></a>
+<a href="https://github.com/CyberCodezilla/Rescue-Link"><img src="./assets/project-2.svg" width="100%" alt="Rescue-Link — Life-saving infrastructure for disasters, floods, earthquakes & network blackouts. Built on…" /></a>
+<a href="https://github.com/CyberCodezilla/Cognee-powered-dev-context"><img src="./assets/project-3.svg" width="100%" alt="Cognee-powered-dev-context — dev·context is a full-stack developer context engine that captures your coding sessions, ingests them…" /></a>
+<a href="https://github.com/CyberCodezilla/ENV-entors"><img src="./assets/project-4.svg" width="100%" alt="ENV-entors — Every route tells a story. Read it before you leave." /></a>
+<a href="https://github.com/CyberCodezilla/Manthan"><img src="./assets/project-5.svg" width="100%" alt="Manthan — The operations layer for revenue disputes. Settles chargebacks, refund requests, and failed payments in…" /></a>
+<a href="https://github.com/CyberCodezilla/PRO_CAD-python"><img src="./assets/project-6.svg" width="100%" alt="PRO_CAD-python — In traditional manufacturing and mechanical engineering, there is a massive friction point between 2D…" /></a>
 
-I'm an engineering student and developer working mostly in the React and Next.js ecosystem, with Tailwind CSS as my default styling toolkit. Most of my serious work happens late at night — the codebase gets my full attention once the day quiets down.
-
-Right now I'm exploring something outside the usual web stack: converting 2D engineering orthographic drawings — front, top, and side views — into accurate 3D models. It's early, but it's the project I'm most excited about.
-
-<p align="center">
-<img src="https://img.shields.io/badge/%F0%9F%8E%93-Engineering%20Student-7dcfff?style=for-the-badge&labelColor=1a1b26"/>
-<img src="https://img.shields.io/badge/%E2%9A%9B%EF%B8%8F-React%20%26%20Next.js-7aa2f7?style=for-the-badge&labelColor=1a1b26"/>
-<img src="https://img.shields.io/badge/%F0%9F%8C%99-Night%20Owl%20Coder-bb9af7?style=for-the-badge&labelColor=1a1b26"/>
-<img src="https://img.shields.io/badge/%F0%9F%93%90-Exploring%202D%20to%203D%20CAD-e0af68?style=for-the-badge&labelColor=1a1b26"/>
-</p>
-
-<br/>
-
-## Featured projects
-
-▍ **[Rake-Transportation System](https://rake-2-0-sih.vercel.app/)** — a Smart India Hackathon prototype for optimizing rake (freight) logistics.
-<br/><img src="https://img.shields.io/website?url=https%3A%2F%2Frake-2-0-sih.vercel.app%2F&label=live&style=flat-square&up_color=9ece6a&down_color=f7768e&labelColor=1a1b26"/>
-
-▍ **[VCET Official College Website](https://old.vcet.edu.in)** — the official web presence for Vidyalankar College of Engineering & Technology.
-<br/><img src="https://img.shields.io/website?url=https%3A%2F%2Fold.vcet.edu.in&label=live&style=flat-square&up_color=9ece6a&down_color=f7768e&labelColor=1a1b26"/>
-
-▍ **[Recruiter-Ranker-Recruiter](https://rrr-resume-ranker-recruiter-fronten.vercel.app/)** — a prototype that ranks resumes to help recruiters shortlist candidates faster.
-<br/><img src="https://img.shields.io/website?url=https%3A%2F%2Frrr-resume-ranker-recruiter-fronten.vercel.app%2F&label=live&style=flat-square&up_color=9ece6a&down_color=f7768e&labelColor=1a1b26"/>
-
-<br/>
+<sub>Autonomously ranked from public repositories (6 selected). See the <a href="./reports/project-selection.md">transparent scoring methodology &amp; report</a>.</sub>
+<!-- AUTONOMOUS-PROJECTS:END -->
 
 ## Tools I reach for
 
-**Languages**
-<p><img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,ts,py,java&theme=dark"/></p>
+<!-- AUTONOMOUS-TOOLS:START -->
+<img src="./assets/tools.svg" width="100%" alt="Programming Languages: Python, TypeScript, JavaScript, PHP, Go, Java; Frontend Development: React, Tailwind CSS, Vite, Next.js, CSS, Expo, React Native; Backend & APIs: FastAPI, Express, Node.js, Flask, gRPC, OpenTelemetry; Databases & Storage: PostgreSQL, DynamoDB, Apache Kafka, ClickHouse, Redis, SQLAlchemy, SQLite; AI, ML & Data Science: NumPy, Pandas, Scikit-Learn, SciPy, Transformers, MediaPipe, ONNX Runtime, OpenCV, PyTorch, XGBoost; DevOps & Infrastructure: GitHub Actions, Docker, Kubernetes, Nginx, Prometheus, Terraform; Cloud & Deployment: Vercel, AWS; Testing & Quality: ESLint, Pytest, Vitest, Jest, Prettier, Ruff; Development Tools: Git, VS Code, Alembic, OpenAPI, uv; CAD & Engineering Tools: build123d, ezdxf, OpenGL, Shapely, Trimesh" />
 
-**Frontend**
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark"/></p>
+<sub>Verified directly from repository manifests, configs, workflows, and GitHub Linguist data. See <a href="./reports/tech-evidence.md">detection evidence</a>.</sub>
+<!-- AUTONOMOUS-TOOLS:END -->
 
-**Backend & data**
-<p><img src="https://skillicons.dev/icons?i=nodejs,php,mysql,mongodb&theme=dark"/></p>
+## Engineering activity
 
-**Infrastructure**
-<p><img src="https://skillicons.dev/icons?i=git,docker,vercel&theme=dark"/></p>
+<!-- AUTONOMOUS-ANALYTICS:START -->
+<img src="./assets/metrics.svg" width="100%" alt="GitHub engineering metrics across public repositories and 12-month contributions." />
+<img src="./assets/activity.svg" width="100%" alt="Animated GitHub contribution heatmap with daily counts." />
+<img src="./assets/languages.svg" width="100%" alt="Repository language distribution across owned public, non-fork repositories." />
+<!-- AUTONOMOUS-ANALYTICS:END -->
 
-<br/>
-
-## Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/sahil-rane-6a539132b/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="40"/></a>
-  <a href="https://www.instagram.com/itz_.sahil_13?igsh=MWRqYmRwazlodXRlNw==" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" height="40"/></a>
-  <a href="https://sahil-rane-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" height="40"/></a>
-  <a href="mailto:sahil.s.rane13012007@gmail.com"><img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" height="40"/></a>
-</p>
-
-<br/>
-
-<div align="center">
-<h2>📡 Live System Analytics</h2>
-<p><i>Deep metrics, precision insights, real-time tracking</i></p>
-</div>
-
-<h3 align="center">📈&nbsp;&nbsp;Live Activity Trend</h3>
-<p align="center">
-<img width="100%" src="https://raw.githubusercontent.com/CyberCodezilla/CyberCodezilla/main/activity-chart.svg"/>
-</p>
-<p align="center"><sub>Self-hosted like the snake below — appears once activity-chart.yml has run for the first time, and redraws itself every 6 hours from then on.</sub></p>
-
-<br/>
-
-<h3 align="center">🧬&nbsp;&nbsp;Language Dominance & Ecosystem Breakdown</h3>
-<p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CyberCodezilla&theme=tokyonight&layout=donut&hide_border=true&langs_count=8"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CyberCodezilla&theme=tokyonight"/>
-</p>
-<p align="center"><sub>⚠️ Left card runs on a shared public instance — self-host it for guaranteed uptime.</sub></p>
-
-<br/>
-
-<h3 align="center">🚀&nbsp;&nbsp;Stats & Achievements</h3>
-<p align="center">
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CyberCodezilla&theme=tokyonight"/>
-<img width="49%" src="https://github-trophies.vercel.app/?username=CyberCodezilla&theme=tokyonight&no-frame=true&no-bg=true&row=2&column=4&margin-w=8"/>
-</p>
-<p align="center"><sub>⚠️ Trophy card runs on a shared public instance — self-host it for guaranteed uptime.</sub></p>
-
-<br/>
-
-<h3 align="center">🐍&nbsp;&nbsp;Contribution Snake — Animated</h3>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CyberCodezilla/CyberCodezilla/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CyberCodezilla/CyberCodezilla/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake animation" width="100%" src="https://raw.githubusercontent.com/CyberCodezilla/CyberCodezilla/output/github-contribution-grid-snake.svg"/>
-</picture>
-</p>
-<p align="center"><sub>Appears once the GitHub Action (snake.yml) has run for the first time.</sub></p>
-
-<br/>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,100:1a1b26&height=90&section=footer" width="100%"/>
-</div>
+<sub>Analytics, featured projects, and technology evidence refresh automatically every six hours via GitHub Actions. The last valid snapshot remains visible between refreshes. Language share reflects public, owned, non-fork, non-archived repositories and is not a measure of proficiency.</sub>
