@@ -1,150 +1,9 @@
 {
-  "generated_at": "2026-12-17T13:33:58Z",
+  "generated_at": "2026-12-17T22:19:35Z",
   "categories": [
     {
       "category": "Programming Languages",
       "items": [
-        {
-          "id": "javascript",
-          "name": "JavaScript",
-          "scopes": [
-            "runtime"
-          ],
-          "repo_count": 16,
-          "repos": [
-            "Abhaya",
-            "auto_filler",
-            "Cognee-powered-dev-context",
-            "ENV-entors",
-            "Lets_Apply",
-            "Manthan",
-            "mdm_experiments",
-            "Mitra-Skill",
-            "MovieTicketBookingSystem",
-            "privacyshield",
-            "Rescue-Link",
-            "RRR-Resume-Ranker-Recruiter-Frontend",
-            "sahil_rane_portfolio",
-            "shikshasetu01",
-            "Telemetry_Health_SIGNOZ",
-            "vcet.edu.in"
-          ],
-          "icon_source": "cached_official",
-          "evidence": [
-            {
-              "repo": "Abhaya",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (13436 B)"
-            },
-            {
-              "repo": "auto_filler",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (200905 B)"
-            },
-            {
-              "repo": "Cognee-powered-dev-context",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (1132 B)"
-            },
-            {
-              "repo": "ENV-entors",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (302 B)"
-            },
-            {
-              "repo": "Lets_Apply",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (2358 B)"
-            },
-            {
-              "repo": "Manthan",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (616 B)"
-            },
-            {
-              "repo": "mdm_experiments",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (9156 B)"
-            },
-            {
-              "repo": "Mitra-Skill",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (1250 B)"
-            },
-            {
-              "repo": "MovieTicketBookingSystem",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (2456 B)"
-            },
-            {
-              "repo": "privacyshield",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (621067 B)"
-            },
-            {
-              "repo": "Rescue-Link",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (6606 B)"
-            },
-            {
-              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (200888 B)"
-            },
-            {
-              "repo": "sahil_rane_portfolio",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (148720 B)"
-            },
-            {
-              "repo": "shikshasetu01",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (574476 B)"
-            },
-            {
-              "repo": "Telemetry_Health_SIGNOZ",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (2211 B)"
-            },
-            {
-              "repo": "vcet.edu.in",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (29415 B)"
-            }
-          ]
-        },
         {
           "id": "python",
           "name": "Python",
@@ -152,12 +11,13 @@
             "config",
             "runtime"
           ],
-          "repo_count": 16,
+          "repo_count": 17,
           "repos": [
             "Cognee-powered-dev-context",
             "Demographic-Data-Analyzer",
             "devops-mini-project",
             "ENV-entors",
+            "LAST-PULSE",
             "Manthan",
             "Mean-Varience-standard-deviation",
             "Medical-Data-Visualizer",
@@ -764,6 +624,34 @@
             {
               "repo": "ENV-entors",
               "file": "ml/tests/test_features.py",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "*.py"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Python (35170 B)"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "scripts/build_trace_and_manifest.py",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "*.py"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "scripts/generate_plots.py",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "*.py"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "scripts/verify_handoff.py",
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "*.py"
@@ -2766,6 +2654,147 @@
           ]
         },
         {
+          "id": "javascript",
+          "name": "JavaScript",
+          "scopes": [
+            "runtime"
+          ],
+          "repo_count": 16,
+          "repos": [
+            "Abhaya",
+            "auto_filler",
+            "Cognee-powered-dev-context",
+            "ENV-entors",
+            "Lets_Apply",
+            "Manthan",
+            "mdm_experiments",
+            "Mitra-Skill",
+            "MovieTicketBookingSystem",
+            "privacyshield",
+            "Rescue-Link",
+            "RRR-Resume-Ranker-Recruiter-Frontend",
+            "sahil_rane_portfolio",
+            "shikshasetu01",
+            "Telemetry_Health_SIGNOZ",
+            "vcet.edu.in"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "Abhaya",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (13436 B)"
+            },
+            {
+              "repo": "auto_filler",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (200905 B)"
+            },
+            {
+              "repo": "Cognee-powered-dev-context",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (1132 B)"
+            },
+            {
+              "repo": "ENV-entors",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (302 B)"
+            },
+            {
+              "repo": "Lets_Apply",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2358 B)"
+            },
+            {
+              "repo": "Manthan",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (616 B)"
+            },
+            {
+              "repo": "mdm_experiments",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (9156 B)"
+            },
+            {
+              "repo": "Mitra-Skill",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (1250 B)"
+            },
+            {
+              "repo": "MovieTicketBookingSystem",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2456 B)"
+            },
+            {
+              "repo": "privacyshield",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (621067 B)"
+            },
+            {
+              "repo": "Rescue-Link",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (6606 B)"
+            },
+            {
+              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (200888 B)"
+            },
+            {
+              "repo": "sahil_rane_portfolio",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (148720 B)"
+            },
+            {
+              "repo": "shikshasetu01",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (574476 B)"
+            },
+            {
+              "repo": "Telemetry_Health_SIGNOZ",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2211 B)"
+            },
+            {
+              "repo": "vcet.edu.in",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (29415 B)"
+            }
+          ]
+        },
+        {
           "id": "typescript",
           "name": "TypeScript",
           "scopes": [
@@ -3205,6 +3234,43 @@
           ]
         },
         {
+          "id": "java",
+          "name": "Java",
+          "scopes": [
+            "config",
+            "runtime"
+          ],
+          "repo_count": 2,
+          "repos": [
+            "LAST-PULSE",
+            "LeetCode_Submissions"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "LAST-PULSE",
+              "file": "android/app/build.gradle.kts",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "build.gradle.kts"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "android/build.gradle.kts",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "build.gradle.kts"
+            },
+            {
+              "repo": "LeetCode_Submissions",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Java (3694 B)"
+            }
+          ]
+        },
+        {
           "id": "php",
           "name": "PHP",
           "scopes": [
@@ -3277,23 +3343,23 @@
           ]
         },
         {
-          "id": "java",
-          "name": "Java",
+          "id": "kotlin",
+          "name": "Kotlin",
           "scopes": [
             "runtime"
           ],
           "repo_count": 1,
           "repos": [
-            "LeetCode_Submissions"
+            "LAST-PULSE"
           ],
           "icon_source": "cached_official",
           "evidence": [
             {
-              "repo": "LeetCode_Submissions",
+              "repo": "LAST-PULSE",
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Java (3694 B)"
+              "matched_token": "Kotlin (583765 B)"
             }
           ]
         }
@@ -5104,12 +5170,13 @@
           "scopes": [
             "config"
           ],
-          "repo_count": 8,
+          "repo_count": 9,
           "repos": [
             "auto_filler",
             "Cognee-powered-dev-context",
             "devops-mini-project",
             "ENV-entors",
+            "LAST-PULSE",
             "LeetCode_Submissions",
             "PRO_CAD-python",
             "Rescue-Link",
@@ -5141,6 +5208,13 @@
             {
               "repo": "ENV-entors",
               "file": ".github/workflows/ci.yml",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": ".github/workflows/*.yml"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": ".github/workflows/mobile-ci.yml",
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": ".github/workflows/*.yml"
@@ -5923,6 +5997,27 @@
           ]
         },
         {
+          "id": "junit",
+          "name": "JUnit",
+          "scopes": [
+            "dev"
+          ],
+          "repo_count": 1,
+          "repos": [
+            "LAST-PULSE"
+          ],
+          "icon_source": "fetched_official",
+          "evidence": [
+            {
+              "repo": "LAST-PULSE",
+              "file": "android/app/build.gradle.kts",
+              "source_type": "gradle_dependency",
+              "dependency_scope": "dev",
+              "matched_token": "junit"
+            }
+          ]
+        },
+        {
           "id": "prettier",
           "name": "Prettier",
           "scopes": [
@@ -5996,7 +6091,7 @@
           "scopes": [
             "dev"
           ],
-          "repo_count": 25,
+          "repo_count": 26,
           "repos": [
             "Abhaya",
             "auto_filler",
@@ -6004,6 +6099,7 @@
             "Demographic-Data-Analyzer",
             "devops-mini-project",
             "ENV-entors",
+            "LAST-PULSE",
             "Lets_Apply",
             "Manthan",
             "mdm_experiments",
@@ -6078,6 +6174,27 @@
             {
               "repo": "ENV-entors",
               "file": ".gitignore",
+              "source_type": "file_pattern",
+              "dependency_scope": "dev",
+              "matched_token": ".gitignore"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": ".gitignore",
+              "source_type": "file_pattern",
+              "dependency_scope": "dev",
+              "matched_token": ".gitignore"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "android/.gitignore",
+              "source_type": "file_pattern",
+              "dependency_scope": "dev",
+              "matched_token": ".gitignore"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "android/app/.gitignore",
               "source_type": "file_pattern",
               "dependency_scope": "dev",
               "matched_token": ".gitignore"
@@ -6359,6 +6476,34 @@
               "source_type": "pyproject_dependency",
               "dependency_scope": "runtime",
               "matched_token": "alembic"
+            }
+          ]
+        },
+        {
+          "id": "gradle",
+          "name": "Gradle",
+          "scopes": [
+            "dev"
+          ],
+          "repo_count": 1,
+          "repos": [
+            "LAST-PULSE"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "LAST-PULSE",
+              "file": "android/app/build.gradle.kts",
+              "source_type": "file_pattern",
+              "dependency_scope": "dev",
+              "matched_token": "build.gradle.kts"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "android/build.gradle.kts",
+              "source_type": "file_pattern",
+              "dependency_scope": "dev",
+              "matched_token": "build.gradle.kts"
             }
           ]
         },
