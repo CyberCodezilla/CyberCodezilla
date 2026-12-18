@@ -1,9 +1,158 @@
 {
-  "generated_at": "2026-12-18T13:06:25Z",
+  "generated_at": "2026-12-18T22:14:23Z",
   "categories": [
     {
       "category": "Programming Languages",
       "items": [
+        {
+          "id": "javascript",
+          "name": "JavaScript",
+          "scopes": [
+            "runtime"
+          ],
+          "repo_count": 17,
+          "repos": [
+            "Abhaya",
+            "auto_filler",
+            "Cognee-powered-dev-context",
+            "ENV-entors",
+            "LAST-PULSE",
+            "Lets_Apply",
+            "Manthan",
+            "mdm_experiments",
+            "Mitra-Skill",
+            "MovieTicketBookingSystem",
+            "privacyshield",
+            "Rescue-Link",
+            "RRR-Resume-Ranker-Recruiter-Frontend",
+            "sahil_rane_portfolio",
+            "shikshasetu01",
+            "Telemetry_Health_SIGNOZ",
+            "vcet.edu.in"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "Abhaya",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (13436 B)"
+            },
+            {
+              "repo": "auto_filler",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (200905 B)"
+            },
+            {
+              "repo": "Cognee-powered-dev-context",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (1132 B)"
+            },
+            {
+              "repo": "ENV-entors",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (302 B)"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (1128 B)"
+            },
+            {
+              "repo": "Lets_Apply",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2358 B)"
+            },
+            {
+              "repo": "Manthan",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (616 B)"
+            },
+            {
+              "repo": "mdm_experiments",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (9156 B)"
+            },
+            {
+              "repo": "Mitra-Skill",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (1250 B)"
+            },
+            {
+              "repo": "MovieTicketBookingSystem",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2456 B)"
+            },
+            {
+              "repo": "privacyshield",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (621067 B)"
+            },
+            {
+              "repo": "Rescue-Link",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (6606 B)"
+            },
+            {
+              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (200888 B)"
+            },
+            {
+              "repo": "sahil_rane_portfolio",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (148720 B)"
+            },
+            {
+              "repo": "shikshasetu01",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (574476 B)"
+            },
+            {
+              "repo": "Telemetry_Health_SIGNOZ",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (2211 B)"
+            },
+            {
+              "repo": "vcet.edu.in",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "JavaScript (29415 B)"
+            }
+          ]
+        },
         {
           "id": "python",
           "name": "Python",
@@ -2654,147 +2803,6 @@
           ]
         },
         {
-          "id": "javascript",
-          "name": "JavaScript",
-          "scopes": [
-            "runtime"
-          ],
-          "repo_count": 16,
-          "repos": [
-            "Abhaya",
-            "auto_filler",
-            "Cognee-powered-dev-context",
-            "ENV-entors",
-            "Lets_Apply",
-            "Manthan",
-            "mdm_experiments",
-            "Mitra-Skill",
-            "MovieTicketBookingSystem",
-            "privacyshield",
-            "Rescue-Link",
-            "RRR-Resume-Ranker-Recruiter-Frontend",
-            "sahil_rane_portfolio",
-            "shikshasetu01",
-            "Telemetry_Health_SIGNOZ",
-            "vcet.edu.in"
-          ],
-          "icon_source": "cached_official",
-          "evidence": [
-            {
-              "repo": "Abhaya",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (13436 B)"
-            },
-            {
-              "repo": "auto_filler",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (200905 B)"
-            },
-            {
-              "repo": "Cognee-powered-dev-context",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (1132 B)"
-            },
-            {
-              "repo": "ENV-entors",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (302 B)"
-            },
-            {
-              "repo": "Lets_Apply",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (2358 B)"
-            },
-            {
-              "repo": "Manthan",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (616 B)"
-            },
-            {
-              "repo": "mdm_experiments",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (9156 B)"
-            },
-            {
-              "repo": "Mitra-Skill",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (1250 B)"
-            },
-            {
-              "repo": "MovieTicketBookingSystem",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (2456 B)"
-            },
-            {
-              "repo": "privacyshield",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (621067 B)"
-            },
-            {
-              "repo": "Rescue-Link",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (6606 B)"
-            },
-            {
-              "repo": "RRR-Resume-Ranker-Recruiter-Frontend",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (200888 B)"
-            },
-            {
-              "repo": "sahil_rane_portfolio",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (148720 B)"
-            },
-            {
-              "repo": "shikshasetu01",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (574476 B)"
-            },
-            {
-              "repo": "Telemetry_Health_SIGNOZ",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (2211 B)"
-            },
-            {
-              "repo": "vcet.edu.in",
-              "file": "github-linguist",
-              "source_type": "linguist_api",
-              "dependency_scope": "runtime",
-              "matched_token": "JavaScript (29415 B)"
-            }
-          ]
-        },
-        {
           "id": "typescript",
           "name": "TypeScript",
           "scopes": [
@@ -2802,11 +2810,12 @@
             "dev",
             "runtime"
           ],
-          "repo_count": 11,
+          "repo_count": 12,
           "repos": [
             "Abhaya",
             "Cognee-powered-dev-context",
             "ENV-entors",
+            "LAST-PULSE",
             "Lets_Apply",
             "Manthan",
             "Mitra-Skill",
@@ -2936,6 +2945,27 @@
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "tsconfig.*.json"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "dev",
+              "matched_token": "typescript"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/tsconfig.json",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "tsconfig.json"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "TypeScript (138442 B)"
             },
             {
               "repo": "Lets_Apply",
@@ -3359,7 +3389,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Kotlin (583765 B)"
+              "matched_token": "Kotlin (584884 B)"
             }
           ]
         }
@@ -4557,6 +4587,72 @@
       "category": "Databases & Storage",
       "items": [
         {
+          "id": "dynamodb",
+          "name": "DynamoDB",
+          "scopes": [
+            "dev",
+            "runtime"
+          ],
+          "repo_count": 3,
+          "repos": [
+            "ENV-entors",
+            "LAST-PULSE",
+            "Rescue-Link"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "ENV-entors",
+              "file": "lambda/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "dev",
+              "matched_token": "@aws-sdk/client-dynamodb"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "runtime",
+              "matched_token": "@aws-sdk/client-dynamodb"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "runtime",
+              "matched_token": "@aws-sdk/lib-dynamodb"
+            },
+            {
+              "repo": "Rescue-Link",
+              "file": "apps/api/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "runtime",
+              "matched_token": "@aws-sdk/client-dynamodb"
+            },
+            {
+              "repo": "Rescue-Link",
+              "file": "apps/api/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "runtime",
+              "matched_token": "@aws-sdk/lib-dynamodb"
+            },
+            {
+              "repo": "Rescue-Link",
+              "file": "apps/lambda/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "runtime",
+              "matched_token": "@aws-sdk/client-dynamodb"
+            },
+            {
+              "repo": "Rescue-Link",
+              "file": "apps/lambda/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "runtime",
+              "matched_token": "@aws-sdk/lib-dynamodb"
+            }
+          ]
+        },
+        {
           "id": "postgresql",
           "name": "PostgreSQL",
           "scopes": [
@@ -4604,57 +4700,6 @@
               "source_type": "npm_dependency",
               "dependency_scope": "runtime",
               "matched_token": "pg"
-            }
-          ]
-        },
-        {
-          "id": "dynamodb",
-          "name": "DynamoDB",
-          "scopes": [
-            "dev",
-            "runtime"
-          ],
-          "repo_count": 2,
-          "repos": [
-            "ENV-entors",
-            "Rescue-Link"
-          ],
-          "icon_source": "cached_official",
-          "evidence": [
-            {
-              "repo": "ENV-entors",
-              "file": "lambda/package.json",
-              "source_type": "npm_dependency",
-              "dependency_scope": "dev",
-              "matched_token": "@aws-sdk/client-dynamodb"
-            },
-            {
-              "repo": "Rescue-Link",
-              "file": "apps/api/package.json",
-              "source_type": "npm_dependency",
-              "dependency_scope": "runtime",
-              "matched_token": "@aws-sdk/client-dynamodb"
-            },
-            {
-              "repo": "Rescue-Link",
-              "file": "apps/api/package.json",
-              "source_type": "npm_dependency",
-              "dependency_scope": "runtime",
-              "matched_token": "@aws-sdk/lib-dynamodb"
-            },
-            {
-              "repo": "Rescue-Link",
-              "file": "apps/lambda/package.json",
-              "source_type": "npm_dependency",
-              "dependency_scope": "runtime",
-              "matched_token": "@aws-sdk/client-dynamodb"
-            },
-            {
-              "repo": "Rescue-Link",
-              "file": "apps/lambda/package.json",
-              "source_type": "npm_dependency",
-              "dependency_scope": "runtime",
-              "matched_token": "@aws-sdk/lib-dynamodb"
             }
           ]
         },
@@ -5214,6 +5259,13 @@
             },
             {
               "repo": "LAST-PULSE",
+              "file": ".github/workflows/backend-ci.yml",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": ".github/workflows/*.yml"
+            },
+            {
+              "repo": "LAST-PULSE",
               "file": ".github/workflows/mobile-ci.yml",
               "source_type": "file_pattern",
               "dependency_scope": "config",
@@ -5544,9 +5596,10 @@
             "dev",
             "runtime"
           ],
-          "repo_count": 2,
+          "repo_count": 3,
           "repos": [
             "ENV-entors",
+            "LAST-PULSE",
             "Rescue-Link"
           ],
           "icon_source": "cached_official",
@@ -5585,6 +5638,13 @@
               "source_type": "pypi_dependency",
               "dependency_scope": "runtime",
               "matched_token": "sagemaker"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/template.yaml",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "template.yaml"
             },
             {
               "repo": "Rescue-Link",
@@ -5676,11 +5736,12 @@
           "scopes": [
             "dev"
           ],
-          "repo_count": 6,
+          "repo_count": 7,
           "repos": [
             "Abhaya",
             "Cognee-powered-dev-context",
             "ENV-entors",
+            "LAST-PULSE",
             "Manthan",
             "mdm_experiments",
             "Mitra-Skill"
@@ -5718,6 +5779,20 @@
             {
               "repo": "ENV-entors",
               "file": "package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "dev",
+              "matched_token": "eslint"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/eslint.config.mjs",
+              "source_type": "file_pattern",
+              "dependency_scope": "dev",
+              "matched_token": "eslint.config.mjs"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/package.json",
               "source_type": "npm_dependency",
               "dependency_scope": "dev",
               "matched_token": "eslint"
@@ -5867,9 +5942,10 @@
           "scopes": [
             "dev"
           ],
-          "repo_count": 3,
+          "repo_count": 4,
           "repos": [
             "ENV-entors",
+            "LAST-PULSE",
             "Mitra-Skill",
             "Rescue-Link"
           ],
@@ -5885,6 +5961,13 @@
             {
               "repo": "ENV-entors",
               "file": "package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "dev",
+              "matched_token": "vitest"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/package.json",
               "source_type": "npm_dependency",
               "dependency_scope": "dev",
               "matched_token": "vitest"
@@ -6195,6 +6278,13 @@
             {
               "repo": "LAST-PULSE",
               "file": "android/app/.gitignore",
+              "source_type": "file_pattern",
+              "dependency_scope": "dev",
+              "matched_token": ".gitignore"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "backend/.gitignore",
               "source_type": "file_pattern",
               "dependency_scope": "dev",
               "matched_token": ".gitignore"

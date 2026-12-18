@@ -1,6 +1,6 @@
 # Verified Technology Stack Evidence
 
-**Generated:** `2026-12-18T13:06:25Z`
+**Generated:** `2026-12-18T22:14:23Z`
 
 Every technology shown on the profile is derived strictly from repository Linguist statistics, dependency manifests, configuration files, container/IaC definitions, or CI/CD workflows.
 
@@ -8,13 +8,13 @@ Every technology shown on the profile is derived strictly from repository Lingui
 
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
+| **JavaScript** | runtime | 17 | `cached_official` | `Abhaya/github-linguist` (JavaScript (13436 B)); `auto_filler/github-linguist` (JavaScript (200905 B)); `Cognee-powered-dev-context/github-linguist` (JavaScript (1132 B)); `ENV-entors/github-linguist` (JavaScript (302 B)); +13 more |
 | **Python** | config, runtime | 17 | `cached_official` | `Cognee-powered-dev-context/backend/alembic/env.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/38133ec623ec_add_index_on_session_status_and_.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/ffc38f9edfce_add_is_encrypted_to_session.py` (*.py); `Cognee-powered-dev-context/backend/app/__init__.py` (*.py); +370 more |
-| **JavaScript** | runtime | 16 | `cached_official` | `Abhaya/github-linguist` (JavaScript (13436 B)); `auto_filler/github-linguist` (JavaScript (200905 B)); `Cognee-powered-dev-context/github-linguist` (JavaScript (1132 B)); `ENV-entors/github-linguist` (JavaScript (302 B)); +12 more |
-| **TypeScript** | config, dev, runtime | 11 | `cached_official` | `Abhaya/github-linguist` (TypeScript (286023 B)); `Abhaya/package.json` (typescript); `Abhaya/tsconfig.json` (tsconfig.json); `Cognee-powered-dev-context/extension/package.json` (typescript); +55 more |
+| **TypeScript** | config, dev, runtime | 12 | `cached_official` | `Abhaya/github-linguist` (TypeScript (286023 B)); `Abhaya/package.json` (typescript); `Abhaya/tsconfig.json` (tsconfig.json); `Cognee-powered-dev-context/extension/package.json` (typescript); +58 more |
 | **Java** | config, runtime | 2 | `cached_official` | `LAST-PULSE/android/app/build.gradle.kts` (build.gradle.kts); `LAST-PULSE/android/build.gradle.kts` (build.gradle.kts); `LeetCode_Submissions/github-linguist` (Java (3694 B)) |
 | **PHP** | runtime | 2 | `cached_official` | `mdm_experiments/github-linguist` (PHP (14706 B)); `MovieTicketBookingSystem/github-linguist` (PHP (133459 B)) |
 | **Go** | config, runtime | 1 | `cached_official` | `Telemetry_Health_SIGNOZ/connector/go.mod` (go.mod); `Telemetry_Health_SIGNOZ/control-plane/go.mod` (go.mod); `Telemetry_Health_SIGNOZ/github-linguist` (Go (369754 B)); `Telemetry_Health_SIGNOZ/processor/go.mod` (go.mod) |
-| **Kotlin** | runtime | 1 | `cached_official` | `LAST-PULSE/github-linguist` (Kotlin (583765 B)) |
+| **Kotlin** | runtime | 1 | `cached_official` | `LAST-PULSE/github-linguist` (Kotlin (584884 B)) |
 
 ## Frontend Development
 
@@ -44,8 +44,8 @@ Every technology shown on the profile is derived strictly from repository Lingui
 
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
+| **DynamoDB** | dev, runtime | 3 | `cached_official` | `ENV-entors/lambda/package.json` (@aws-sdk/client-dynamodb); `LAST-PULSE/backend/package.json` (@aws-sdk/client-dynamodb); `LAST-PULSE/backend/package.json` (@aws-sdk/lib-dynamodb); `Rescue-Link/apps/api/package.json` (@aws-sdk/client-dynamodb); +3 more |
 | **PostgreSQL** | runtime | 3 | `cached_official` | `Cognee-powered-dev-context/backend/requirements-core.txt` (psycopg2-binary); `Cognee-powered-dev-context/pyproject.toml` (psycopg2-binary); `Manthan/manthan-api/docker-compose.yml` (postgres:16-alpine); `Manthan/manthan-api/pyproject.toml` (asyncpg); +1 more |
-| **DynamoDB** | dev, runtime | 2 | `cached_official` | `ENV-entors/lambda/package.json` (@aws-sdk/client-dynamodb); `Rescue-Link/apps/api/package.json` (@aws-sdk/client-dynamodb); `Rescue-Link/apps/api/package.json` (@aws-sdk/lib-dynamodb); `Rescue-Link/apps/lambda/package.json` (@aws-sdk/client-dynamodb); +1 more |
 | **Apache Kafka** | runtime | 1 | `cached_official` | `Telemetry_Health_SIGNOZ/control-plane/go.mod` (github.com/segmentio/kafka-go); `Telemetry_Health_SIGNOZ/docker-compose.db.yaml` (redpandadata/redpanda:v23.2.19); `Telemetry_Health_SIGNOZ/docker-compose.yml` (redpandadata/redpanda:v23.2.19) |
 | **ClickHouse** | runtime | 1 | `cached_official` | `Telemetry_Health_SIGNOZ/control-plane/go.mod` (github.com/ClickHouse/clickhouse-go/v2); `Telemetry_Health_SIGNOZ/docker-compose.db.yaml` (clickhouse/clickhouse-server:25.5.6); `Telemetry_Health_SIGNOZ/docker-compose.yml` (clickhouse/clickhouse-server:25.5.6) |
 | **Redis** | runtime | 1 | `cached_official` | `sahil_rane_portfolio/package.json` (@upstash/redis) |
@@ -71,7 +71,7 @@ Every technology shown on the profile is derived strictly from repository Lingui
 
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
-| **GitHub Actions** | config | 9 | `cached_official` | `auto_filler/.github/workflows/release.yml` (.github/workflows/*.yml); `Cognee-powered-dev-context/.github/workflows/update_live_docs.yml` (.github/workflows/*.yml); `devops-mini-project/.github/workflows/ci.yml` (.github/workflows/*.yml); `ENV-entors/.github/workflows/ci.yml` (.github/workflows/*.yml); +8 more |
+| **GitHub Actions** | config | 9 | `cached_official` | `auto_filler/.github/workflows/release.yml` (.github/workflows/*.yml); `Cognee-powered-dev-context/.github/workflows/update_live_docs.yml` (.github/workflows/*.yml); `devops-mini-project/.github/workflows/ci.yml` (.github/workflows/*.yml); `ENV-entors/.github/workflows/ci.yml` (.github/workflows/*.yml); +9 more |
 | **Docker** | config | 5 | `cached_official` | `Cognee-powered-dev-context/backend/Dockerfile` (dockerfile); `Cognee-powered-dev-context/docker-compose.yml` (docker-compose.yml); `Cognee-powered-dev-context/frontend/Dockerfile` (dockerfile); `devops-mini-project/Dockerfile` (dockerfile); +7 more |
 | **Kubernetes** | config | 1 | `cached_official` | `Telemetry_Health_SIGNOZ/control-plane/deployments/helm/Chart.yaml` (chart.yaml); `Telemetry_Health_SIGNOZ/pours/kustomization.yaml` (kustomization.yaml) |
 | **Nginx** | config | 1 | `cached_official` | `Telemetry_Health_SIGNOZ/dashboard/nginx.conf` (nginx.conf) |
@@ -83,15 +83,15 @@ Every technology shown on the profile is derived strictly from repository Lingui
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
 | **Vercel** | config | 6 | `cached_official` | `Cognee-powered-dev-context/frontend/vercel.json` (vercel.json); `Manthan/manthan-ui/vercel.json` (vercel.json); `Mitra-Skill/vercel.json` (vercel.json); `privacyshield/vercel.json` (vercel.json); +2 more |
-| **AWS** | config, dev, runtime | 2 | `cached_official` | `ENV-entors/.github/workflows/ci.yml` (aws-actions/); `ENV-entors/infrastructure/template.yaml` (template.yaml); `ENV-entors/lambda/package.json` (@aws-sdk/client-sagemaker-runtime); `ENV-entors/ml/requirements.txt` (boto3); +12 more |
+| **AWS** | config, dev, runtime | 3 | `cached_official` | `ENV-entors/.github/workflows/ci.yml` (aws-actions/); `ENV-entors/infrastructure/template.yaml` (template.yaml); `ENV-entors/lambda/package.json` (@aws-sdk/client-sagemaker-runtime); `ENV-entors/ml/requirements.txt` (boto3); +13 more |
 
 ## Testing & Quality
 
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
-| **ESLint** | dev | 6 | `cached_official` | `Abhaya/eslint.config.js` (eslint.config.js); `Abhaya/package.json` (eslint); `Cognee-powered-dev-context/frontend/eslint.config.mjs` (eslint.config.mjs); `Cognee-powered-dev-context/frontend/package.json` (eslint); +7 more |
+| **ESLint** | dev | 7 | `cached_official` | `Abhaya/eslint.config.js` (eslint.config.js); `Abhaya/package.json` (eslint); `Cognee-powered-dev-context/frontend/eslint.config.mjs` (eslint.config.mjs); `Cognee-powered-dev-context/frontend/package.json` (eslint); +9 more |
 | **Pytest** | dev | 5 | `cached_official` | `devops-mini-project/.github/workflows/ci.yml` (pytest); `devops-mini-project/requirements.txt` (pytest); `ENV-entors/.github/workflows/ci.yml` (pytest); `ENV-entors/ml/requirements.txt` (pytest); +7 more |
-| **Vitest** | dev | 3 | `cached_official` | `ENV-entors/.github/workflows/ci.yml` (vitest); `ENV-entors/package.json` (vitest); `Mitra-Skill/package.json` (vitest); `Mitra-Skill/vitest.config.ts` (vitest.config.ts); +9 more |
+| **Vitest** | dev | 4 | `cached_official` | `ENV-entors/.github/workflows/ci.yml` (vitest); `ENV-entors/package.json` (vitest); `LAST-PULSE/backend/package.json` (vitest); `Mitra-Skill/package.json` (vitest); +10 more |
 | **Jest** | dev | 1 | `cached_official` | `Cognee-powered-dev-context/frontend/jest.config.js` (jest.config.js); `Cognee-powered-dev-context/frontend/package.json` (jest) |
 | **JUnit** | dev | 1 | `cached_official` | `LAST-PULSE/android/app/build.gradle.kts` (junit) |
 | **Prettier** | dev | 1 | `cached_official` | `Mitra-Skill/.prettierrc` (.prettierrc); `Mitra-Skill/package.json` (prettier) |
@@ -101,7 +101,7 @@ Every technology shown on the profile is derived strictly from repository Lingui
 
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
-| **Git** | dev | 26 | `cached_official` | `Abhaya/.gitignore` (.gitignore); `Abhaya/backend/.gitignore` (.gitignore); `auto_filler/.gitignore` (.gitignore); `Cognee-powered-dev-context/.gitignore` (.gitignore); +33 more |
+| **Git** | dev | 26 | `cached_official` | `Abhaya/.gitignore` (.gitignore); `Abhaya/backend/.gitignore` (.gitignore); `auto_filler/.gitignore` (.gitignore); `Cognee-powered-dev-context/.gitignore` (.gitignore); +34 more |
 | **VS Code** | dev | 5 | `cached_official` | `Abhaya/.vscode/extensions.json` (.vscode/extensions.json); `Abhaya/.vscode/settings.json` (.vscode/settings.json); `Demographic-Data-Analyzer/.vscode/settings.json` (.vscode/settings.json); `Medical-Data-Visualizer/.vscode/settings.json` (.vscode/settings.json); +2 more |
 | **Alembic** | dev, runtime | 1 | `cached_fallback` | `Cognee-powered-dev-context/backend/alembic.ini` (alembic.ini); `Cognee-powered-dev-context/backend/requirements-core.txt` (alembic); `Cognee-powered-dev-context/pyproject.toml` (alembic) |
 | **Gradle** | dev | 1 | `cached_official` | `LAST-PULSE/android/app/build.gradle.kts` (build.gradle.kts); `LAST-PULSE/android/build.gradle.kts` (build.gradle.kts) |
