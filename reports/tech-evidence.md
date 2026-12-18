@@ -1,6 +1,6 @@
 # Verified Technology Stack Evidence
 
-**Generated:** `2026-12-17T22:19:35Z`
+**Generated:** `2026-12-18T05:40:35Z`
 
 Every technology shown on the profile is derived strictly from repository Linguist statistics, dependency manifests, configuration files, container/IaC definitions, or CI/CD workflows.
 
@@ -93,7 +93,7 @@ Every technology shown on the profile is derived strictly from repository Lingui
 | **Pytest** | dev | 5 | `cached_official` | `devops-mini-project/.github/workflows/ci.yml` (pytest); `devops-mini-project/requirements.txt` (pytest); `ENV-entors/.github/workflows/ci.yml` (pytest); `ENV-entors/ml/requirements.txt` (pytest); +7 more |
 | **Vitest** | dev | 3 | `cached_official` | `ENV-entors/.github/workflows/ci.yml` (vitest); `ENV-entors/package.json` (vitest); `Mitra-Skill/package.json` (vitest); `Mitra-Skill/vitest.config.ts` (vitest.config.ts); +9 more |
 | **Jest** | dev | 1 | `cached_official` | `Cognee-powered-dev-context/frontend/jest.config.js` (jest.config.js); `Cognee-powered-dev-context/frontend/package.json` (jest) |
-| **JUnit** | dev | 1 | `fetched_official` | `LAST-PULSE/android/app/build.gradle.kts` (junit) |
+| **JUnit** | dev | 1 | `cached_official` | `LAST-PULSE/android/app/build.gradle.kts` (junit) |
 | **Prettier** | dev | 1 | `cached_official` | `Mitra-Skill/.prettierrc` (.prettierrc); `Mitra-Skill/package.json` (prettier) |
 | **Ruff** | dev | 1 | `cached_official` | `Manthan/agent/pyproject.toml` (tool.ruff); `Manthan/manthan-api/pyproject.toml` (ruff); `Manthan/manthan-api/pyproject.toml` (tool.ruff) |
 
