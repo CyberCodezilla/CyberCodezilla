@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:36:11Z",
+  "generated_at": "2026-12-19T21:31:19Z",
   "disclaimer": "Heuristic scores measure observable repository structure, modularity, testing, CI/CD, documentation, security hygiene, community signals, and maintenance activity. They are not a complete assessment of runtime correctness or true engineering quality.",
   "selected": [
     {
@@ -104,12 +104,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.96
+        "recency_maintenance": 6.95
       },
-      "raw_score": 78.28,
+      "raw_score": 78.27,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.28,
+      "final_score": 78.27,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -135,9 +135,9 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-19T11:44:22Z",
-      "effective_source_files": 62,
-      "effective_source_bytes": 681905,
+      "pushed_at": "2026-12-19T12:56:31Z",
+      "effective_source_files": 63,
+      "effective_source_bytes": 722865,
       "test_files_count": 8,
       "workflow_files_count": 2,
       "architecture_dirs": [
@@ -146,19 +146,19 @@
         "src"
       ],
       "breakdown": {
-        "architecture_modularity": 18.43,
+        "architecture_modularity": 18.45,
         "implementation_depth": 16.2,
         "testing_infrastructure": 12.35,
         "cicd_deployment": 7.0,
         "documentation_quality": 8.0,
         "security_quality": 8.0,
-        "community_ecosystem": 0.69,
+        "community_ecosystem": 0.8,
         "recency_maintenance": 5.67
       },
-      "raw_score": 76.34,
+      "raw_score": 76.47,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 76.34,
+      "final_score": 76.47,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -273,12 +273,12 @@
         "documentation_quality": 6.0,
         "security_quality": 5.0,
         "community_ecosystem": 1.87,
-        "recency_maintenance": 4.23
+        "recency_maintenance": 4.22
       },
-      "raw_score": 71.09,
+      "raw_score": 71.08,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 71.09,
+      "final_score": 71.08,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -444,12 +444,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.96
+        "recency_maintenance": 6.95
       },
-      "raw_score": 78.28,
+      "raw_score": 78.27,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.28,
+      "final_score": 78.27,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -475,9 +475,9 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-19T11:44:22Z",
-      "effective_source_files": 62,
-      "effective_source_bytes": 681905,
+      "pushed_at": "2026-12-19T12:56:31Z",
+      "effective_source_files": 63,
+      "effective_source_bytes": 722865,
       "test_files_count": 8,
       "workflow_files_count": 2,
       "architecture_dirs": [
@@ -486,19 +486,19 @@
         "src"
       ],
       "breakdown": {
-        "architecture_modularity": 18.43,
+        "architecture_modularity": 18.45,
         "implementation_depth": 16.2,
         "testing_infrastructure": 12.35,
         "cicd_deployment": 7.0,
         "documentation_quality": 8.0,
         "security_quality": 8.0,
-        "community_ecosystem": 0.69,
+        "community_ecosystem": 0.8,
         "recency_maintenance": 5.67
       },
-      "raw_score": 76.34,
+      "raw_score": 76.47,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 76.34,
+      "final_score": 76.47,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -613,12 +613,12 @@
         "documentation_quality": 6.0,
         "security_quality": 5.0,
         "community_ecosystem": 1.87,
-        "recency_maintenance": 4.23
+        "recency_maintenance": 4.22
       },
-      "raw_score": 71.09,
+      "raw_score": 71.08,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 71.09,
+      "final_score": 71.08,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -825,12 +825,12 @@
         "documentation_quality": 10.5,
         "security_quality": 3.0,
         "community_ecosystem": 6.35,
-        "recency_maintenance": 3.35
+        "recency_maintenance": 3.34
       },
-      "raw_score": 57.5,
+      "raw_score": 57.49,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 57.5,
+      "final_score": 57.49,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -871,12 +871,12 @@
         "documentation_quality": 8.0,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 6.24
+        "recency_maintenance": 6.23
       },
-      "raw_score": 57.05,
+      "raw_score": 57.04,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 57.05,
+      "final_score": 57.04,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1001,7 +1001,7 @@
         "Updated Sep 2026"
       ],
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "pushed_at": "2026-09-17T08:44:08Z",
       "effective_source_files": 28,
       "effective_source_bytes": 219049,
@@ -1019,13 +1019,13 @@
         "cicd_deployment": 0.0,
         "documentation_quality": 7.92,
         "security_quality": 2.0,
-        "community_ecosystem": 0.0,
+        "community_ecosystem": 1.11,
         "recency_maintenance": 4.67
       },
-      "raw_score": 42.21,
+      "raw_score": 43.32,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 42.21,
+      "final_score": 43.32,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1065,12 +1065,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 1.5,
-        "recency_maintenance": 5.21
+        "recency_maintenance": 5.2
       },
-      "raw_score": 41.75,
+      "raw_score": 41.74,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 41.75,
+      "final_score": 41.74,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1110,12 +1110,12 @@
         "documentation_quality": 5.4,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 5.02
+        "recency_maintenance": 5.01
       },
-      "raw_score": 40.81,
+      "raw_score": 40.8,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 40.81,
+      "final_score": 40.8,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1292,12 +1292,12 @@
         "documentation_quality": 8.0,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.24
+        "recency_maintenance": 3.23
       },
-      "raw_score": 28.46,
+      "raw_score": 28.45,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 28.46,
+      "final_score": 28.45,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1452,12 +1452,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.96
+        "recency_maintenance": 6.95
       },
-      "raw_score": 78.28,
+      "raw_score": 78.27,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.28,
+      "final_score": 78.27,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1483,9 +1483,9 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushed_at": "2026-12-19T11:44:22Z",
-      "effective_source_files": 62,
-      "effective_source_bytes": 681905,
+      "pushed_at": "2026-12-19T12:56:31Z",
+      "effective_source_files": 63,
+      "effective_source_bytes": 722865,
       "test_files_count": 8,
       "workflow_files_count": 2,
       "architecture_dirs": [
@@ -1494,19 +1494,19 @@
         "src"
       ],
       "breakdown": {
-        "architecture_modularity": 18.43,
+        "architecture_modularity": 18.45,
         "implementation_depth": 16.2,
         "testing_infrastructure": 12.35,
         "cicd_deployment": 7.0,
         "documentation_quality": 8.0,
         "security_quality": 8.0,
-        "community_ecosystem": 0.69,
+        "community_ecosystem": 0.8,
         "recency_maintenance": 5.67
       },
-      "raw_score": 76.34,
+      "raw_score": 76.47,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 76.34,
+      "final_score": 76.47,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1621,12 +1621,12 @@
         "documentation_quality": 6.0,
         "security_quality": 5.0,
         "community_ecosystem": 1.87,
-        "recency_maintenance": 4.23
+        "recency_maintenance": 4.22
       },
-      "raw_score": 71.09,
+      "raw_score": 71.08,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 71.09,
+      "final_score": 71.08,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1833,12 +1833,12 @@
         "documentation_quality": 10.5,
         "security_quality": 3.0,
         "community_ecosystem": 6.35,
-        "recency_maintenance": 3.35
+        "recency_maintenance": 3.34
       },
-      "raw_score": 57.5,
+      "raw_score": 57.49,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 57.5,
+      "final_score": 57.49,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1879,12 +1879,12 @@
         "documentation_quality": 8.0,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 6.24
+        "recency_maintenance": 6.23
       },
-      "raw_score": 57.05,
+      "raw_score": 57.04,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 57.05,
+      "final_score": 57.04,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2009,7 +2009,7 @@
         "Updated Sep 2026"
       ],
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "pushed_at": "2026-09-17T08:44:08Z",
       "effective_source_files": 28,
       "effective_source_bytes": 219049,
@@ -2027,13 +2027,13 @@
         "cicd_deployment": 0.0,
         "documentation_quality": 7.92,
         "security_quality": 2.0,
-        "community_ecosystem": 0.0,
+        "community_ecosystem": 1.11,
         "recency_maintenance": 4.67
       },
-      "raw_score": 42.21,
+      "raw_score": 43.32,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 42.21,
+      "final_score": 43.32,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2073,12 +2073,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 1.5,
-        "recency_maintenance": 5.21
+        "recency_maintenance": 5.2
       },
-      "raw_score": 41.75,
+      "raw_score": 41.74,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 41.75,
+      "final_score": 41.74,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2118,12 +2118,12 @@
         "documentation_quality": 5.4,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 5.02
+        "recency_maintenance": 5.01
       },
-      "raw_score": 40.81,
+      "raw_score": 40.8,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 40.81,
+      "final_score": 40.8,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2300,12 +2300,12 @@
         "documentation_quality": 8.0,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.24
+        "recency_maintenance": 3.23
       },
-      "raw_score": 28.46,
+      "raw_score": 28.45,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 28.46,
+      "final_score": 28.45,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2391,9 +2391,9 @@
         "documentation_quality": 6.59,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.51
+        "recency_maintenance": 3.5
       },
-      "raw_score": 34.22,
+      "raw_score": 34.21,
       "penalty_multiplier": 0.65,
       "penalty_notes": [
         "minimal_flat_structure"
@@ -2443,14 +2443,14 @@
         "documentation_quality": 0.47,
         "security_quality": 0.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 0.8
+        "recency_maintenance": 0.79
       },
-      "raw_score": 24.31,
+      "raw_score": 24.3,
       "penalty_multiplier": 0.85,
       "penalty_notes": [
         "single_snapshot_history"
       ],
-      "final_score": 20.66,
+      "final_score": 20.65,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
       "selected": false,
@@ -2531,9 +2531,9 @@
         "documentation_quality": 5.88,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.78
+        "recency_maintenance": 1.77
       },
-      "raw_score": 26.16,
+      "raw_score": 26.15,
       "penalty_multiplier": 0.65,
       "penalty_notes": [
         "minimal_flat_structure"
@@ -2667,9 +2667,9 @@
         "documentation_quality": 1.39,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.78
+        "recency_maintenance": 1.77
       },
-      "raw_score": 21.81,
+      "raw_score": 21.8,
       "penalty_multiplier": 0.45,
       "penalty_notes": [
         "tutorial_or_exercise_signals"
@@ -2830,7 +2830,7 @@
       "name": "shikshasetu01",
       "html_url": "https://github.com/CyberCodezilla/shikshasetu01",
       "reason": "below_qualification_threshold",
-      "score": 20.66,
+      "score": 20.65,
       "stars": 0,
       "forks": 0
     },

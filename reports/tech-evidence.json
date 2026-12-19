@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:36:11Z",
+  "generated_at": "2026-12-19T21:31:19Z",
   "categories": [
     {
       "category": "Programming Languages",
@@ -782,7 +782,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (54334 B)"
+              "matched_token": "Python (118888 B)"
             },
             {
               "repo": "LAST-PULSE",
@@ -794,6 +794,13 @@
             {
               "repo": "LAST-PULSE",
               "file": "scripts/generate_plots.py",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "*.py"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "scripts/render_chapter_redesign.py",
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "*.py"
