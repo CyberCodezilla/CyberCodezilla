@@ -1,6 +1,6 @@
 # Verified Technology Stack Evidence
 
-**Generated:** `2026-12-19T05:30:22Z`
+**Generated:** `2026-12-19T12:36:11Z`
 
 Every technology shown on the profile is derived strictly from repository Linguist statistics, dependency manifests, configuration files, container/IaC definitions, or CI/CD workflows.
 
@@ -9,7 +9,7 @@ Every technology shown on the profile is derived strictly from repository Lingui
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
 | **JavaScript** | runtime | 17 | `cached_official` | `Abhaya/github-linguist` (JavaScript (13436 B)); `auto_filler/github-linguist` (JavaScript (200905 B)); `Cognee-powered-dev-context/github-linguist` (JavaScript (1132 B)); `ENV-entors/github-linguist` (JavaScript (302 B)); +13 more |
-| **Python** | config, runtime | 17 | `cached_official` | `Cognee-powered-dev-context/backend/alembic/env.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/38133ec623ec_add_index_on_session_status_and_.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/ffc38f9edfce_add_is_encrypted_to_session.py` (*.py); `Cognee-powered-dev-context/backend/app/__init__.py` (*.py); +370 more |
+| **Python** | config, runtime | 17 | `cached_official` | `Cognee-powered-dev-context/backend/alembic/env.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/38133ec623ec_add_index_on_session_status_and_.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/ffc38f9edfce_add_is_encrypted_to_session.py` (*.py); `Cognee-powered-dev-context/backend/app/__init__.py` (*.py); +372 more |
 | **TypeScript** | config, dev, runtime | 12 | `cached_official` | `Abhaya/github-linguist` (TypeScript (286023 B)); `Abhaya/package.json` (typescript); `Abhaya/tsconfig.json` (tsconfig.json); `Cognee-powered-dev-context/extension/package.json` (typescript); +58 more |
 | **Java** | config, runtime | 2 | `cached_official` | `LAST-PULSE/android/app/build.gradle.kts` (build.gradle.kts); `LAST-PULSE/android/build.gradle.kts` (build.gradle.kts); `LeetCode_Submissions/github-linguist` (Java (3694 B)) |
 | **PHP** | runtime | 2 | `cached_official` | `mdm_experiments/github-linguist` (PHP (14706 B)); `MovieTicketBookingSystem/github-linguist` (PHP (133459 B)) |

@@ -19,7 +19,7 @@ I'm an engineering student in Mumbai who enjoys building full-stack systems, dev
 <!-- AUTONOMOUS-PROJECTS:START -->
 <a href="https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ"><img src="./assets/project-1.svg" width="100%" alt="Telemetry_Health_SIGNOZ — A production-grade OpenTelemetry Collector processor + AI-powered control plane that…" /></a>
 <a href="https://github.com/CyberCodezilla/Rescue-Link"><img src="./assets/project-2.svg" width="100%" alt="Rescue-Link — Life-saving infrastructure for disasters, floods, earthquakes & network blackouts Built on AWS…" /></a>
-<a href="https://github.com/CyberCodezilla/LAST-PULSE"><img src="./assets/project-3.svg" width="100%" alt="LAST-PULSE — A winter route can outlast the phone that created it." /></a>
+<a href="https://github.com/CyberCodezilla/LAST-PULSE"><img src="./assets/project-3.svg" width="100%" alt="LAST-PULSE — If one phone dies on the trail, who still has the latest meeting point?" /></a>
 <a href="https://github.com/CyberCodezilla/Cognee-powered-dev-context"><img src="./assets/project-4.svg" width="100%" alt="Cognee-powered-dev-context — A full-stack developer context engine that captures your coding sessions, builds semantic…" /></a>
 <a href="https://github.com/CyberCodezilla/ENV-entors"><img src="./assets/project-5.svg" width="100%" alt="ENV-entors — Every route tells a story. Read it before you leave." /></a>
 <a href="https://github.com/CyberCodezilla/privacyshield"><img src="./assets/project-6.svg" width="100%" alt="privacyshield — Empowering Enterprise AI Adoption with Zero Data Leakage. PrivacyShield is a high-performance…" /></a>
