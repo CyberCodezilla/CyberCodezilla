@@ -1,6 +1,6 @@
 # Verified Technology Stack Evidence
 
-**Generated:** `2026-12-20T12:42:06Z`
+**Generated:** `2026-12-20T21:48:39Z`
 
 Every technology shown on the profile is derived strictly from repository Linguist statistics, dependency manifests, configuration files, container/IaC definitions, or CI/CD workflows.
 
@@ -9,7 +9,7 @@ Every technology shown on the profile is derived strictly from repository Lingui
 | Technology | Scopes | Repos | Icon Source | Sample Evidence |
 | --- | --- | ---: | --- | --- |
 | **JavaScript** | runtime | 17 | `cached_official` | `Abhaya/github-linguist` (JavaScript (13436 B)); `auto_filler/github-linguist` (JavaScript (200905 B)); `Cognee-powered-dev-context/github-linguist` (JavaScript (1132 B)); `ENV-entors/github-linguist` (JavaScript (302 B)); +13 more |
-| **Python** | config, runtime | 17 | `cached_official` | `Cognee-powered-dev-context/backend/alembic/env.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/38133ec623ec_add_index_on_session_status_and_.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/ffc38f9edfce_add_is_encrypted_to_session.py` (*.py); `Cognee-powered-dev-context/backend/app/__init__.py` (*.py); +376 more |
+| **Python** | config, runtime | 17 | `cached_official` | `Cognee-powered-dev-context/backend/alembic/env.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/38133ec623ec_add_index_on_session_status_and_.py` (*.py); `Cognee-powered-dev-context/backend/alembic/versions/ffc38f9edfce_add_is_encrypted_to_session.py` (*.py); `Cognee-powered-dev-context/backend/app/__init__.py` (*.py); +377 more |
 | **TypeScript** | config, dev, runtime | 12 | `cached_official` | `Abhaya/github-linguist` (TypeScript (286023 B)); `Abhaya/package.json` (typescript); `Abhaya/tsconfig.json` (tsconfig.json); `Cognee-powered-dev-context/extension/package.json` (typescript); +60 more |
 | **Java** | config, runtime | 2 | `cached_official` | `LAST-PULSE/android/app/build.gradle.kts` (build.gradle.kts); `LAST-PULSE/android/build.gradle.kts` (build.gradle.kts); `LeetCode_Submissions/github-linguist` (Java (3694 B)) |
 | **PHP** | runtime | 2 | `cached_official` | `mdm_experiments/github-linguist` (PHP (14706 B)); `MovieTicketBookingSystem/github-linguist` (PHP (133459 B)) |
@@ -26,7 +26,7 @@ Every technology shown on the profile is derived strictly from repository Lingui
 | **Tailwind CSS** | config, dev, runtime | 9 | `cached_official` | `Cognee-powered-dev-context/frontend/package.json` (@tailwindcss/postcss); `Cognee-powered-dev-context/frontend/package.json` (tailwindcss); `ENV-entors/apps/web/package.json` (tailwindcss); `ENV-entors/apps/web/tailwind.config.ts` (tailwind.config.ts); +14 more |
 | **Vite** | config, dev | 8 | `cached_official` | `Manthan/manthan-ui/package.json` (vite); `Manthan/manthan-ui/vite.config.ts` (vite.config.ts); `mdm_experiments/Experiment-08/code/package.json` (vite); `mdm_experiments/Experiment-08/code/vite.config.js` (vite.config.js); +14 more |
 | **Next.js** | config, runtime | 3 | `cached_official` | `Cognee-powered-dev-context/frontend/next.config.ts` (next.config.ts); `Cognee-powered-dev-context/frontend/package.json` (next); `ENV-entors/apps/web/next.config.mjs` (next.config.mjs); `ENV-entors/apps/web/package.json` (next); +4 more |
-| **Astro** | config, runtime | 1 | `cached_official` | `LAST-PULSE/github-linguist` (Astro (105197 B)); `LAST-PULSE/web/astro.config.mjs` (astro.config.mjs); `LAST-PULSE/web/package.json` (astro) |
+| **Astro** | config, runtime | 1 | `cached_official` | `LAST-PULSE/github-linguist` (Astro (123661 B)); `LAST-PULSE/web/astro.config.mjs` (astro.config.mjs); `LAST-PULSE/web/package.json` (astro) |
 | **Expo** | config, runtime | 1 | `cached_official` | `Abhaya/app.json` (app.json); `Abhaya/eas.json` (eas.json); `Abhaya/package.json` (expo); `Abhaya/package.json` (expo-router) |
 | **React Native** | runtime | 1 | `cached_official` | `Abhaya/package.json` (react-native) |
 

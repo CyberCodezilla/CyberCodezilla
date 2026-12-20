@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:42:06Z",
+  "generated_at": "2026-12-20T21:48:39Z",
   "categories": [
     {
       "category": "Programming Languages",
@@ -782,7 +782,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (155831 B)"
+              "matched_token": "Python (173934 B)"
             },
             {
               "repo": "LAST-PULSE",
@@ -822,6 +822,13 @@
             {
               "repo": "LAST-PULSE",
               "file": "scripts/render_readme_chapters.py",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "*.py"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "scripts/render_readme_demo_frame.py",
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "*.py"
@@ -3028,7 +3035,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (211376 B)"
+              "matched_token": "TypeScript (212824 B)"
             },
             {
               "repo": "Lets_Apply",
@@ -4313,7 +4320,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Astro (105197 B)"
+              "matched_token": "Astro (123661 B)"
             },
             {
               "repo": "LAST-PULSE",
