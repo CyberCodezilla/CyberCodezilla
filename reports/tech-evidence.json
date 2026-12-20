@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:24:57Z",
+  "generated_at": "2026-12-20T12:42:06Z",
   "categories": [
     {
       "category": "Programming Languages",
@@ -65,7 +65,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "JavaScript (1128 B)"
+              "matched_token": "JavaScript (4978 B)"
             },
             {
               "repo": "Lets_Apply",
@@ -782,7 +782,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Python (118888 B)"
+              "matched_token": "Python (155831 B)"
             },
             {
               "repo": "LAST-PULSE",
@@ -794,6 +794,13 @@
             {
               "repo": "LAST-PULSE",
               "file": "scripts/generate_plots.py",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "*.py"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "scripts/prepare_site_media.py",
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "*.py"
@@ -821,7 +828,21 @@
             },
             {
               "repo": "LAST-PULSE",
+              "file": "scripts/render_site_motion.py",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "*.py"
+            },
+            {
+              "repo": "LAST-PULSE",
               "file": "scripts/verify_handoff.py",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "*.py"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "web/tests/qa_and_capture.py",
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "*.py"
@@ -2986,7 +3007,21 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (138442 B)"
+              "matched_token": "TypeScript (147094 B)"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "web/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "dev",
+              "matched_token": "typescript"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "web/tsconfig.json",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "tsconfig.json"
             },
             {
               "repo": "Lets_Apply",
@@ -3410,7 +3445,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "Kotlin (584884 B)"
+              "matched_token": "Kotlin (664748 B)"
             }
           ]
         }
@@ -3425,11 +3460,12 @@
           "scopes": [
             "runtime"
           ],
-          "repo_count": 15,
+          "repo_count": 16,
           "repos": [
             "auto_filler",
             "Cognee-powered-dev-context",
             "ENV-entors",
+            "LAST-PULSE",
             "Lets_Apply",
             "Manthan",
             "mdm_experiments",
@@ -3465,6 +3501,13 @@
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
               "matched_token": "CSS (3167 B)"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "CSS (4803 B)"
             },
             {
               "repo": "Lets_Apply",
@@ -4249,6 +4292,42 @@
               "source_type": "npm_dependency",
               "dependency_scope": "runtime",
               "matched_token": "next"
+            }
+          ]
+        },
+        {
+          "id": "astro",
+          "name": "Astro",
+          "scopes": [
+            "config",
+            "runtime"
+          ],
+          "repo_count": 1,
+          "repos": [
+            "LAST-PULSE"
+          ],
+          "icon_source": "cached_official",
+          "evidence": [
+            {
+              "repo": "LAST-PULSE",
+              "file": "github-linguist",
+              "source_type": "linguist_api",
+              "dependency_scope": "runtime",
+              "matched_token": "Astro (105197 B)"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "web/astro.config.mjs",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "astro.config.mjs"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "web/package.json",
+              "source_type": "npm_dependency",
+              "dependency_scope": "runtime",
+              "matched_token": "astro"
             }
           ]
         },
@@ -5554,9 +5633,10 @@
           "scopes": [
             "config"
           ],
-          "repo_count": 6,
+          "repo_count": 7,
           "repos": [
             "Cognee-powered-dev-context",
+            "LAST-PULSE",
             "Manthan",
             "Mitra-Skill",
             "privacyshield",
@@ -5568,6 +5648,13 @@
             {
               "repo": "Cognee-powered-dev-context",
               "file": "frontend/vercel.json",
+              "source_type": "file_pattern",
+              "dependency_scope": "config",
+              "matched_token": "vercel.json"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "web/vercel.json",
               "source_type": "file_pattern",
               "dependency_scope": "config",
               "matched_token": "vercel.json"
@@ -6306,6 +6393,13 @@
             {
               "repo": "LAST-PULSE",
               "file": "backend/.gitignore",
+              "source_type": "file_pattern",
+              "dependency_scope": "dev",
+              "matched_token": ".gitignore"
+            },
+            {
+              "repo": "LAST-PULSE",
+              "file": "web/.gitignore",
               "source_type": "file_pattern",
               "dependency_scope": "dev",
               "matched_token": ".gitignore"

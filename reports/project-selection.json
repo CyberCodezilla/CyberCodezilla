@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:24:57Z",
+  "generated_at": "2026-12-20T12:42:06Z",
   "disclaimer": "Heuristic scores measure observable repository structure, modularity, testing, CI/CD, documentation, security hygiene, community signals, and maintenance activity. They are not a complete assessment of runtime correctness or true engineering quality.",
   "selected": [
     {
@@ -59,6 +59,56 @@
       "featured_excluded": false
     },
     {
+      "name": "LAST-PULSE",
+      "html_url": "https://github.com/CyberCodezilla/LAST-PULSE",
+      "homepage": "https://lastpulse-frostrelay.vercel.app",
+      "primary_language": "Kotlin",
+      "domain_label": "WEB APPLICATION",
+      "summary": "If one phone dies on the trail, who still has the latest meeting point?",
+      "top_stack": [
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Python"
+      ],
+      "highlights": [
+        "9 test files",
+        "CI/CD",
+        "Updated Dec 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-20T12:05:39Z",
+      "effective_source_files": 70,
+      "effective_source_bytes": 837142,
+      "test_files_count": 9,
+      "workflow_files_count": 2,
+      "architecture_dirs": [
+        "app",
+        "backend",
+        "components",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 20.0,
+        "implementation_depth": 16.6,
+        "testing_infrastructure": 12.75,
+        "cicd_deployment": 7.0,
+        "documentation_quality": 8.0,
+        "security_quality": 9.0,
+        "community_ecosystem": 2.54,
+        "recency_maintenance": 5.85
+      },
+      "raw_score": 81.74,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 81.74,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true,
+      "featured_excluded": false
+    },
+    {
       "name": "Rescue-Link",
       "html_url": "https://github.com/CyberCodezilla/Rescue-Link",
       "homepage": null,
@@ -104,61 +154,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.94
+        "recency_maintenance": 6.93
       },
-      "raw_score": 78.26,
+      "raw_score": 78.25,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.26,
-      "qualified": true,
-      "disqualification_reason": null,
-      "selected": true,
-      "featured_excluded": false
-    },
-    {
-      "name": "LAST-PULSE",
-      "html_url": "https://github.com/CyberCodezilla/LAST-PULSE",
-      "homepage": null,
-      "primary_language": "Kotlin",
-      "domain_label": "KOTLIN ENGINEERING",
-      "summary": "If one phone dies on the trail, who still has the latest meeting point?",
-      "top_stack": [
-        "Java",
-        "JavaScript",
-        "Kotlin",
-        "Python"
-      ],
-      "highlights": [
-        "8 test files",
-        "CI/CD",
-        "Updated Dec 2026"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-19T12:56:31Z",
-      "effective_source_files": 63,
-      "effective_source_bytes": 722865,
-      "test_files_count": 8,
-      "workflow_files_count": 2,
-      "architecture_dirs": [
-        "app",
-        "backend",
-        "src"
-      ],
-      "breakdown": {
-        "architecture_modularity": 18.45,
-        "implementation_depth": 16.2,
-        "testing_infrastructure": 12.35,
-        "cicd_deployment": 7.0,
-        "documentation_quality": 8.0,
-        "security_quality": 8.0,
-        "community_ecosystem": 0.8,
-        "recency_maintenance": 5.67
-      },
-      "raw_score": 76.47,
-      "penalty_multiplier": 1.0,
-      "penalty_notes": [],
-      "final_score": 76.47,
+      "final_score": 78.25,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -214,12 +215,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 3.15
+        "recency_maintenance": 3.14
       },
-      "raw_score": 72.56,
+      "raw_score": 72.55,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 72.56,
+      "final_score": 72.55,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -329,12 +330,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 6.41
+        "recency_maintenance": 6.4
       },
-      "raw_score": 67.83,
+      "raw_score": 67.82,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 67.83,
+      "final_score": 67.82,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -399,6 +400,56 @@
       "featured_excluded": false
     },
     {
+      "name": "LAST-PULSE",
+      "html_url": "https://github.com/CyberCodezilla/LAST-PULSE",
+      "homepage": "https://lastpulse-frostrelay.vercel.app",
+      "primary_language": "Kotlin",
+      "domain_label": "WEB APPLICATION",
+      "summary": "If one phone dies on the trail, who still has the latest meeting point?",
+      "top_stack": [
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Python"
+      ],
+      "highlights": [
+        "9 test files",
+        "CI/CD",
+        "Updated Dec 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-20T12:05:39Z",
+      "effective_source_files": 70,
+      "effective_source_bytes": 837142,
+      "test_files_count": 9,
+      "workflow_files_count": 2,
+      "architecture_dirs": [
+        "app",
+        "backend",
+        "components",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 20.0,
+        "implementation_depth": 16.6,
+        "testing_infrastructure": 12.75,
+        "cicd_deployment": 7.0,
+        "documentation_quality": 8.0,
+        "security_quality": 9.0,
+        "community_ecosystem": 2.54,
+        "recency_maintenance": 5.85
+      },
+      "raw_score": 81.74,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 81.74,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true,
+      "featured_excluded": false
+    },
+    {
       "name": "Rescue-Link",
       "html_url": "https://github.com/CyberCodezilla/Rescue-Link",
       "homepage": null,
@@ -444,61 +495,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.94
+        "recency_maintenance": 6.93
       },
-      "raw_score": 78.26,
+      "raw_score": 78.25,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.26,
-      "qualified": true,
-      "disqualification_reason": null,
-      "selected": true,
-      "featured_excluded": false
-    },
-    {
-      "name": "LAST-PULSE",
-      "html_url": "https://github.com/CyberCodezilla/LAST-PULSE",
-      "homepage": null,
-      "primary_language": "Kotlin",
-      "domain_label": "KOTLIN ENGINEERING",
-      "summary": "If one phone dies on the trail, who still has the latest meeting point?",
-      "top_stack": [
-        "Java",
-        "JavaScript",
-        "Kotlin",
-        "Python"
-      ],
-      "highlights": [
-        "8 test files",
-        "CI/CD",
-        "Updated Dec 2026"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-19T12:56:31Z",
-      "effective_source_files": 63,
-      "effective_source_bytes": 722865,
-      "test_files_count": 8,
-      "workflow_files_count": 2,
-      "architecture_dirs": [
-        "app",
-        "backend",
-        "src"
-      ],
-      "breakdown": {
-        "architecture_modularity": 18.45,
-        "implementation_depth": 16.2,
-        "testing_infrastructure": 12.35,
-        "cicd_deployment": 7.0,
-        "documentation_quality": 8.0,
-        "security_quality": 8.0,
-        "community_ecosystem": 0.8,
-        "recency_maintenance": 5.67
-      },
-      "raw_score": 76.47,
-      "penalty_multiplier": 1.0,
-      "penalty_notes": [],
-      "final_score": 76.47,
+      "final_score": 78.25,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -554,12 +556,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 3.15
+        "recency_maintenance": 3.14
       },
-      "raw_score": 72.56,
+      "raw_score": 72.55,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 72.56,
+      "final_score": 72.55,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -669,12 +671,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 6.41
+        "recency_maintenance": 6.4
       },
-      "raw_score": 67.83,
+      "raw_score": 67.82,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 67.83,
+      "final_score": 67.82,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -871,12 +873,12 @@
         "documentation_quality": 8.0,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 6.22
+        "recency_maintenance": 6.21
       },
-      "raw_score": 57.03,
+      "raw_score": 57.02,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 57.03,
+      "final_score": 57.02,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -922,12 +924,12 @@
         "documentation_quality": 5.23,
         "security_quality": 4.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.96
+        "recency_maintenance": 3.95
       },
-      "raw_score": 54.06,
+      "raw_score": 54.05,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 54.06,
+      "final_score": 54.05,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1065,12 +1067,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 1.5,
-        "recency_maintenance": 5.19
+        "recency_maintenance": 5.18
       },
-      "raw_score": 41.73,
+      "raw_score": 41.72,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 41.73,
+      "final_score": 41.72,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1292,12 +1294,12 @@
         "documentation_quality": 8.0,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.23
+        "recency_maintenance": 3.22
       },
-      "raw_score": 28.45,
+      "raw_score": 28.44,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 28.45,
+      "final_score": 28.44,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1337,12 +1339,12 @@
         "documentation_quality": 0.49,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.37
+        "recency_maintenance": 1.36
       },
-      "raw_score": 28.12,
+      "raw_score": 28.11,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 28.12,
+      "final_score": 28.11,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1407,6 +1409,56 @@
       "featured_excluded": false
     },
     {
+      "name": "LAST-PULSE",
+      "html_url": "https://github.com/CyberCodezilla/LAST-PULSE",
+      "homepage": "https://lastpulse-frostrelay.vercel.app",
+      "primary_language": "Kotlin",
+      "domain_label": "WEB APPLICATION",
+      "summary": "If one phone dies on the trail, who still has the latest meeting point?",
+      "top_stack": [
+        "Java",
+        "JavaScript",
+        "Kotlin",
+        "Python"
+      ],
+      "highlights": [
+        "9 test files",
+        "CI/CD",
+        "Updated Dec 2026"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-20T12:05:39Z",
+      "effective_source_files": 70,
+      "effective_source_bytes": 837142,
+      "test_files_count": 9,
+      "workflow_files_count": 2,
+      "architecture_dirs": [
+        "app",
+        "backend",
+        "components",
+        "src"
+      ],
+      "breakdown": {
+        "architecture_modularity": 20.0,
+        "implementation_depth": 16.6,
+        "testing_infrastructure": 12.75,
+        "cicd_deployment": 7.0,
+        "documentation_quality": 8.0,
+        "security_quality": 9.0,
+        "community_ecosystem": 2.54,
+        "recency_maintenance": 5.85
+      },
+      "raw_score": 81.74,
+      "penalty_multiplier": 1.0,
+      "penalty_notes": [],
+      "final_score": 81.74,
+      "qualified": true,
+      "disqualification_reason": null,
+      "selected": true,
+      "featured_excluded": false
+    },
+    {
       "name": "Rescue-Link",
       "html_url": "https://github.com/CyberCodezilla/Rescue-Link",
       "homepage": null,
@@ -1452,61 +1504,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.94
+        "recency_maintenance": 6.93
       },
-      "raw_score": 78.26,
+      "raw_score": 78.25,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.26,
-      "qualified": true,
-      "disqualification_reason": null,
-      "selected": true,
-      "featured_excluded": false
-    },
-    {
-      "name": "LAST-PULSE",
-      "html_url": "https://github.com/CyberCodezilla/LAST-PULSE",
-      "homepage": null,
-      "primary_language": "Kotlin",
-      "domain_label": "KOTLIN ENGINEERING",
-      "summary": "If one phone dies on the trail, who still has the latest meeting point?",
-      "top_stack": [
-        "Java",
-        "JavaScript",
-        "Kotlin",
-        "Python"
-      ],
-      "highlights": [
-        "8 test files",
-        "CI/CD",
-        "Updated Dec 2026"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-19T12:56:31Z",
-      "effective_source_files": 63,
-      "effective_source_bytes": 722865,
-      "test_files_count": 8,
-      "workflow_files_count": 2,
-      "architecture_dirs": [
-        "app",
-        "backend",
-        "src"
-      ],
-      "breakdown": {
-        "architecture_modularity": 18.45,
-        "implementation_depth": 16.2,
-        "testing_infrastructure": 12.35,
-        "cicd_deployment": 7.0,
-        "documentation_quality": 8.0,
-        "security_quality": 8.0,
-        "community_ecosystem": 0.8,
-        "recency_maintenance": 5.67
-      },
-      "raw_score": 76.47,
-      "penalty_multiplier": 1.0,
-      "penalty_notes": [],
-      "final_score": 76.47,
+      "final_score": 78.25,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1562,12 +1565,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 3.15
+        "recency_maintenance": 3.14
       },
-      "raw_score": 72.56,
+      "raw_score": 72.55,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 72.56,
+      "final_score": 72.55,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1677,12 +1680,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 6.41
+        "recency_maintenance": 6.4
       },
-      "raw_score": 67.83,
+      "raw_score": 67.82,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 67.83,
+      "final_score": 67.82,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1879,12 +1882,12 @@
         "documentation_quality": 8.0,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 6.22
+        "recency_maintenance": 6.21
       },
-      "raw_score": 57.03,
+      "raw_score": 57.02,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 57.03,
+      "final_score": 57.02,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1930,12 +1933,12 @@
         "documentation_quality": 5.23,
         "security_quality": 4.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.96
+        "recency_maintenance": 3.95
       },
-      "raw_score": 54.06,
+      "raw_score": 54.05,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 54.06,
+      "final_score": 54.05,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2073,12 +2076,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 1.5,
-        "recency_maintenance": 5.19
+        "recency_maintenance": 5.18
       },
-      "raw_score": 41.73,
+      "raw_score": 41.72,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 41.73,
+      "final_score": 41.72,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2300,12 +2303,12 @@
         "documentation_quality": 8.0,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.23
+        "recency_maintenance": 3.22
       },
-      "raw_score": 28.45,
+      "raw_score": 28.44,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 28.45,
+      "final_score": 28.44,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2345,12 +2348,12 @@
         "documentation_quality": 0.49,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.37
+        "recency_maintenance": 1.36
       },
-      "raw_score": 28.12,
+      "raw_score": 28.11,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 28.12,
+      "final_score": 28.11,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2575,14 +2578,14 @@
         "documentation_quality": 3.06,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.77
+        "recency_maintenance": 1.76
       },
-      "raw_score": 16.43,
+      "raw_score": 16.42,
       "penalty_multiplier": 0.65,
       "penalty_notes": [
         "minimal_flat_structure"
       ],
-      "final_score": 10.68,
+      "final_score": 10.67,
       "qualified": false,
       "disqualification_reason": "below_qualification_threshold",
       "selected": false,
@@ -2621,9 +2624,9 @@
         "documentation_quality": 1.33,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.78
+        "recency_maintenance": 1.77
       },
-      "raw_score": 21.94,
+      "raw_score": 21.93,
       "penalty_multiplier": 0.45,
       "penalty_notes": [
         "tutorial_or_exercise_signals"
@@ -2713,9 +2716,9 @@
         "documentation_quality": 1.34,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.77
+        "recency_maintenance": 1.76
       },
-      "raw_score": 21.74,
+      "raw_score": 21.73,
       "penalty_multiplier": 0.45,
       "penalty_notes": [
         "tutorial_or_exercise_signals"
@@ -2784,7 +2787,7 @@
       "name": "Mean-Varience-standard-deviation",
       "html_url": "https://github.com/CyberCodezilla/Mean-Varience-standard-deviation",
       "reason": "below_qualification_threshold",
-      "score": 10.68,
+      "score": 10.67,
       "stars": 0,
       "forks": 0
     },
