@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:26:02Z",
+  "generated_at": "2026-12-22T23:23:39Z",
   "disclaimer": "Heuristic scores measure observable repository structure, modularity, testing, CI/CD, documentation, security hygiene, community signals, and maintenance activity. They are not a complete assessment of runtime correctness or true engineering quality.",
   "selected": [
     {
@@ -97,12 +97,12 @@
         "documentation_quality": 8.0,
         "security_quality": 9.0,
         "community_ecosystem": 2.7,
-        "recency_maintenance": 5.8
+        "recency_maintenance": 5.79
       },
-      "raw_score": 81.85,
+      "raw_score": 81.84,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 81.85,
+      "final_score": 81.84,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -154,12 +154,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.88
+        "recency_maintenance": 6.87
       },
-      "raw_score": 78.2,
+      "raw_score": 78.19,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.2,
+      "final_score": 78.19,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -274,12 +274,12 @@
         "documentation_quality": 6.0,
         "security_quality": 5.0,
         "community_ecosystem": 1.87,
-        "recency_maintenance": 4.17
+        "recency_maintenance": 4.16
       },
-      "raw_score": 71.03,
+      "raw_score": 71.02,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 71.03,
+      "final_score": 71.02,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -330,12 +330,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 6.35
+        "recency_maintenance": 6.34
       },
-      "raw_score": 67.77,
+      "raw_score": 67.76,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 67.77,
+      "final_score": 67.76,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -438,12 +438,12 @@
         "documentation_quality": 8.0,
         "security_quality": 9.0,
         "community_ecosystem": 2.7,
-        "recency_maintenance": 5.8
+        "recency_maintenance": 5.79
       },
-      "raw_score": 81.85,
+      "raw_score": 81.84,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 81.85,
+      "final_score": 81.84,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -495,12 +495,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.88
+        "recency_maintenance": 6.87
       },
-      "raw_score": 78.2,
+      "raw_score": 78.19,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.2,
+      "final_score": 78.19,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -615,12 +615,12 @@
         "documentation_quality": 6.0,
         "security_quality": 5.0,
         "community_ecosystem": 1.87,
-        "recency_maintenance": 4.17
+        "recency_maintenance": 4.16
       },
-      "raw_score": 71.03,
+      "raw_score": 71.02,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 71.03,
+      "final_score": 71.02,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -671,12 +671,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 6.35
+        "recency_maintenance": 6.34
       },
-      "raw_score": 67.77,
+      "raw_score": 67.76,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 67.77,
+      "final_score": 67.76,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -777,12 +777,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 3.57,
-        "recency_maintenance": 4.66
+        "recency_maintenance": 4.65
       },
-      "raw_score": 61.03,
+      "raw_score": 61.02,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 61.03,
+      "final_score": 61.02,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -873,12 +873,12 @@
         "documentation_quality": 8.0,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 6.16
+        "recency_maintenance": 6.15
       },
-      "raw_score": 56.97,
+      "raw_score": 56.96,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 56.97,
+      "final_score": 56.96,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -924,12 +924,12 @@
         "documentation_quality": 5.23,
         "security_quality": 4.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.92
+        "recency_maintenance": 3.91
       },
-      "raw_score": 54.02,
+      "raw_score": 54.01,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 54.02,
+      "final_score": 54.01,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1022,12 +1022,12 @@
         "documentation_quality": 7.92,
         "security_quality": 2.0,
         "community_ecosystem": 1.46,
-        "recency_maintenance": 6.94
+        "recency_maintenance": 6.93
       },
-      "raw_score": 46.34,
+      "raw_score": 46.33,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 46.34,
+      "final_score": 46.33,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1067,12 +1067,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 1.5,
-        "recency_maintenance": 5.14
+        "recency_maintenance": 5.13
       },
-      "raw_score": 41.68,
+      "raw_score": 41.67,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 41.68,
+      "final_score": 41.67,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1112,12 +1112,12 @@
         "documentation_quality": 5.4,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 4.97
+        "recency_maintenance": 4.96
       },
-      "raw_score": 40.76,
+      "raw_score": 40.75,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 40.76,
+      "final_score": 40.75,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1206,12 +1206,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 2.45
+        "recency_maintenance": 2.44
       },
-      "raw_score": 32.17,
+      "raw_score": 32.16,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 32.17,
+      "final_score": 32.16,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1252,12 +1252,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.37
+        "recency_maintenance": 1.36
       },
-      "raw_score": 31.1,
+      "raw_score": 31.09,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 31.1,
+      "final_score": 31.09,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1447,12 +1447,12 @@
         "documentation_quality": 8.0,
         "security_quality": 9.0,
         "community_ecosystem": 2.7,
-        "recency_maintenance": 5.8
+        "recency_maintenance": 5.79
       },
-      "raw_score": 81.85,
+      "raw_score": 81.84,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 81.85,
+      "final_score": 81.84,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1504,12 +1504,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 2.61,
-        "recency_maintenance": 6.88
+        "recency_maintenance": 6.87
       },
-      "raw_score": 78.2,
+      "raw_score": 78.19,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 78.2,
+      "final_score": 78.19,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1624,12 +1624,12 @@
         "documentation_quality": 6.0,
         "security_quality": 5.0,
         "community_ecosystem": 1.87,
-        "recency_maintenance": 4.17
+        "recency_maintenance": 4.16
       },
-      "raw_score": 71.03,
+      "raw_score": 71.02,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 71.03,
+      "final_score": 71.02,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1680,12 +1680,12 @@
         "documentation_quality": 6.0,
         "security_quality": 6.0,
         "community_ecosystem": 1.52,
-        "recency_maintenance": 6.35
+        "recency_maintenance": 6.34
       },
-      "raw_score": 67.77,
+      "raw_score": 67.76,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 67.77,
+      "final_score": 67.76,
       "qualified": true,
       "disqualification_reason": null,
       "selected": true,
@@ -1786,12 +1786,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 3.57,
-        "recency_maintenance": 4.66
+        "recency_maintenance": 4.65
       },
-      "raw_score": 61.03,
+      "raw_score": 61.02,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 61.03,
+      "final_score": 61.02,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1882,12 +1882,12 @@
         "documentation_quality": 8.0,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 6.16
+        "recency_maintenance": 6.15
       },
-      "raw_score": 56.97,
+      "raw_score": 56.96,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 56.97,
+      "final_score": 56.96,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -1933,12 +1933,12 @@
         "documentation_quality": 5.23,
         "security_quality": 4.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.92
+        "recency_maintenance": 3.91
       },
-      "raw_score": 54.02,
+      "raw_score": 54.01,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 54.02,
+      "final_score": 54.01,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2031,12 +2031,12 @@
         "documentation_quality": 7.92,
         "security_quality": 2.0,
         "community_ecosystem": 1.46,
-        "recency_maintenance": 6.94
+        "recency_maintenance": 6.93
       },
-      "raw_score": 46.34,
+      "raw_score": 46.33,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 46.34,
+      "final_score": 46.33,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2076,12 +2076,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 1.5,
-        "recency_maintenance": 5.14
+        "recency_maintenance": 5.13
       },
-      "raw_score": 41.68,
+      "raw_score": 41.67,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 41.68,
+      "final_score": 41.67,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2121,12 +2121,12 @@
         "documentation_quality": 5.4,
         "security_quality": 2.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 4.97
+        "recency_maintenance": 4.96
       },
-      "raw_score": 40.76,
+      "raw_score": 40.75,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 40.76,
+      "final_score": 40.75,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2215,12 +2215,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 2.45
+        "recency_maintenance": 2.44
       },
-      "raw_score": 32.17,
+      "raw_score": 32.16,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 32.17,
+      "final_score": 32.16,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2261,12 +2261,12 @@
         "documentation_quality": 6.0,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.37
+        "recency_maintenance": 1.36
       },
-      "raw_score": 31.1,
+      "raw_score": 31.09,
       "penalty_multiplier": 1.0,
       "penalty_notes": [],
-      "final_score": 31.1,
+      "final_score": 31.09,
       "qualified": true,
       "disqualification_reason": null,
       "selected": false,
@@ -2394,9 +2394,9 @@
         "documentation_quality": 6.59,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 3.45
+        "recency_maintenance": 3.44
       },
-      "raw_score": 34.16,
+      "raw_score": 34.15,
       "penalty_multiplier": 0.65,
       "penalty_notes": [
         "minimal_flat_structure"
@@ -2534,9 +2534,9 @@
         "documentation_quality": 5.88,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.75
+        "recency_maintenance": 1.74
       },
-      "raw_score": 26.13,
+      "raw_score": 26.12,
       "penalty_multiplier": 0.65,
       "penalty_notes": [
         "minimal_flat_structure"
@@ -2670,9 +2670,9 @@
         "documentation_quality": 1.39,
         "security_quality": 1.0,
         "community_ecosystem": 0.0,
-        "recency_maintenance": 1.75
+        "recency_maintenance": 1.74
       },
-      "raw_score": 21.78,
+      "raw_score": 21.77,
       "penalty_multiplier": 0.45,
       "penalty_notes": [
         "tutorial_or_exercise_signals"
