@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:36:24Z",
+  "generated_at": "2026-12-25T18:53:28Z",
   "categories": [
     {
       "category": "Programming Languages",
@@ -3035,7 +3035,7 @@
               "file": "github-linguist",
               "source_type": "linguist_api",
               "dependency_scope": "runtime",
-              "matched_token": "TypeScript (212824 B)"
+              "matched_token": "TypeScript (216881 B)"
             },
             {
               "repo": "Lets_Apply",
