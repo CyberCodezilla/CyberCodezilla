@@ -1,6 +1,6 @@
 # Autonomous Project Selection Report
 
-**Generated:** `2026-12-29T20:14:21Z`
+**Generated:** `2026-12-30T06:55:47Z`
 
 > **Scope & Disclaimer:** Heuristic scores measure observable repository structure, modularity, testing, CI/CD, documentation, security hygiene, community signals, and maintenance activity. They are not a complete assessment of runtime correctness or true engineering quality.
 
@@ -8,27 +8,27 @@
 
 | Rank | Repository | Score | Arch | Depth | Tests | CI/CD | Docs | Sec | Community | Recency | Multiplier |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | [Telemetry_Health_SIGNOZ](https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ) | **86.51** | 19.8 | 16.6 | 14.0 | 13.0 | 12.0 | 4.5 | 3.4 | 3.2 | 1.00x |
-| 2 | [LAST-PULSE](https://github.com/CyberCodezilla/LAST-PULSE) | **81.66** | 20.0 | 16.6 | 12.8 | 7.0 | 8.0 | 9.0 | 2.7 | 5.6 | 1.00x |
-| 3 | [Rescue-Link](https://github.com/CyberCodezilla/Rescue-Link) | **78.00** | 19.9 | 15.8 | 14.0 | 7.0 | 6.0 | 6.0 | 2.6 | 6.7 | 1.00x |
+| 1 | [Telemetry_Health_SIGNOZ](https://github.com/CyberCodezilla/Telemetry_Health_SIGNOZ) | **86.50** | 19.8 | 16.6 | 14.0 | 13.0 | 12.0 | 4.5 | 3.4 | 3.2 | 1.00x |
+| 2 | [LAST-PULSE](https://github.com/CyberCodezilla/LAST-PULSE) | **81.65** | 20.0 | 16.6 | 12.8 | 7.0 | 8.0 | 9.0 | 2.7 | 5.6 | 1.00x |
+| 3 | [Rescue-Link](https://github.com/CyberCodezilla/Rescue-Link) | **77.99** | 19.9 | 15.8 | 14.0 | 7.0 | 6.0 | 6.0 | 2.6 | 6.7 | 1.00x |
 | 4 | [Cognee-powered-dev-context](https://github.com/CyberCodezilla/Cognee-powered-dev-context) | **72.45** | 19.8 | 15.8 | 12.8 | 7.5 | 6.0 | 6.0 | 1.5 | 3.0 | 1.00x |
-| 5 | [ENV-entors](https://github.com/CyberCodezilla/ENV-entors) | **70.90** | 19.7 | 15.8 | 14.0 | 4.5 | 6.0 | 5.0 | 1.9 | 4.0 | 1.00x |
-| 6 | [privacyshield](https://github.com/CyberCodezilla/privacyshield) | **67.60** | 20.0 | 18.0 | 7.9 | 2.0 | 6.0 | 6.0 | 1.5 | 6.2 | 1.00x |
+| 5 | [ENV-entors](https://github.com/CyberCodezilla/ENV-entors) | **70.89** | 19.7 | 15.8 | 14.0 | 4.5 | 6.0 | 5.0 | 1.9 | 4.0 | 1.00x |
+| 6 | [privacyshield](https://github.com/CyberCodezilla/privacyshield) | **67.59** | 20.0 | 18.0 | 7.9 | 2.0 | 6.0 | 6.0 | 1.5 | 6.2 | 1.00x |
 
 ## Other Qualifying Repositories
 
 | Repository | Score | Source Files | Tests | CI Files | Notes |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [Manthan](https://github.com/CyberCodezilla/Manthan) | 66.85 | 166 | 2 | 0 | excluded_from_featured_by_config |
-| [PRO_CAD-python](https://github.com/CyberCodezilla/PRO_CAD-python) | 60.92 | 43 | 15 | 1 | qualified |
+| [Manthan](https://github.com/CyberCodezilla/Manthan) | 66.84 | 166 | 2 | 0 | excluded_from_featured_by_config |
+| [PRO_CAD-python](https://github.com/CyberCodezilla/PRO_CAD-python) | 60.91 | 43 | 15 | 1 | qualified |
 | [vcet.edu.in](https://github.com/CyberCodezilla/vcet.edu.in) | 57.42 | 519 | 0 | 0 | qualified |
-| [Zero-Touch](https://github.com/CyberCodezilla/Zero-Touch) | 56.78 | 58 | 26 | 0 | qualified |
-| [Mitra-Skill](https://github.com/CyberCodezilla/Mitra-Skill) | 53.89 | 115 | 2 | 0 | qualified |
+| [Zero-Touch](https://github.com/CyberCodezilla/Zero-Touch) | 56.77 | 58 | 26 | 0 | qualified |
+| [Mitra-Skill](https://github.com/CyberCodezilla/Mitra-Skill) | 53.88 | 115 | 2 | 0 | qualified |
 | [Abhaya](https://github.com/CyberCodezilla/Abhaya) | 53.85 | 65 | 1 | 0 | qualified |
-| [Lets_Apply](https://github.com/CyberCodezilla/Lets_Apply) | 46.49 | 29 | 0 | 0 | qualified |
-| [auto_filler](https://github.com/CyberCodezilla/auto_filler) | 41.53 | 13 | 2 | 1 | qualified |
-| [sahil_rane_portfolio](https://github.com/CyberCodezilla/sahil_rane_portfolio) | 40.64 | 13 | 0 | 0 | qualified |
-| [RRR-Resume-Ranker-Recruiter-Frontend](https://github.com/CyberCodezilla/RRR-Resume-Ranker-Recruiter-Frontend) | 39.92 | 23 | 0 | 0 | qualified |
+| [Lets_Apply](https://github.com/CyberCodezilla/Lets_Apply) | 46.48 | 29 | 0 | 0 | qualified |
+| [auto_filler](https://github.com/CyberCodezilla/auto_filler) | 41.52 | 13 | 2 | 1 | qualified |
+| [sahil_rane_portfolio](https://github.com/CyberCodezilla/sahil_rane_portfolio) | 40.63 | 13 | 0 | 0 | qualified |
+| [RRR-Resume-Ranker-Recruiter-Frontend](https://github.com/CyberCodezilla/RRR-Resume-Ranker-Recruiter-Frontend) | 39.91 | 23 | 0 | 0 | qualified |
 | [RRR-Resume-Ranker-Recruiter-Backend](https://github.com/CyberCodezilla/RRR-Resume-Ranker-Recruiter-Backend) | 32.10 | 8 | 0 | 0 | qualified |
 | [MovieTicketBookingSystem](https://github.com/CyberCodezilla/MovieTicketBookingSystem) | 31.04 | 28 | 2 | 0 | qualified |
 | [trace-doctor](https://github.com/CyberCodezilla/trace-doctor) | 28.30 | 12 | 0 | 0 | qualified |
@@ -44,12 +44,12 @@
 | Demographic-Data-Analyzer | `below_qualification_threshold` | score 9.74 |
 | devops-mini-project | `insufficient_source_code` | score 22.11 |
 | git-practical-ex2 | `empty_repository` | filtered before scoring |
-| LeetCode_Submissions | `below_qualification_threshold` | score 20.00 |
-| Mean-Varience-standard-deviation | `below_qualification_threshold` | score 10.62 |
+| LeetCode_Submissions | `below_qualification_threshold` | score 19.99 |
+| Mean-Varience-standard-deviation | `below_qualification_threshold` | score 10.61 |
 | Medical-Data-Visualizer | `below_qualification_threshold` | score 9.83 |
 | Page-View-Time-Series-Visualizer | `below_qualification_threshold` | score 9.77 |
 | research-graph | `ordinary_fork` | filtered before scoring |
-| Sea-Level-Predictor | `below_qualification_threshold` | score 16.94 |
+| Sea-Level-Predictor | `below_qualification_threshold` | score 16.93 |
 | Shiksha-Setu_Trial | `empty_repository` | filtered before scoring |
 | shikshasetu01 | `below_qualification_threshold` | score 20.62 |
 | SynapseFeed | `empty_repository` | filtered before scoring |
